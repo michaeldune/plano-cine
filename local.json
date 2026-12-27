@@ -1,0 +1,3457 @@
+{
+  "id": "plano-local",
+  "name": "Plano Local",
+  "version": "1.3.0",
+  "presets": [
+    {
+      "id": "mini-edit",
+      "name": "MiniMax H3 Image · References",
+      "enabled": true,
+      "template": "sdxl",
+      "promptStyle": "natural",
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/mini-edit.json",
+        "displayModel": "MiniMax H3 Image",
+        "steps": 6,
+        "cfg": 1,
+        "denoise": 1,
+        "template": "sdxl",
+        "promptStyle": "natural",
+        "values": {
+          "quality": ""
+        },
+        "negativePrompt": "",
+        "resolutionOverrides": {
+          "1:1": {
+            "width": 2048,
+            "height": 2048
+          },
+          "16:9": {
+            "width": 2720,
+            "height": 1536
+          },
+          "9:16": {
+            "width": 1536,
+            "height": 2720
+          },
+          "4:3": {
+            "width": 2368,
+            "height": 1760
+          },
+          "3:4": {
+            "width": 1760,
+            "height": 2368
+          },
+          "3:2": {
+            "width": 2496,
+            "height": 1664
+          },
+          "2:3": {
+            "width": 1664,
+            "height": 2496
+          },
+          "21:9": {
+            "width": 3136,
+            "height": 1344
+          }
+        },
+        "requirements": {
+          "sizeGB": 45.2,
+          "minRamGB": 32,
+          "minVramGB": 12,
+          "recommendedVramGB": 16
+        },
+        "checksums": {
+          "https://huggingface.co/Comfy-Org/MiniMax-H3-Image/resolve/0bb149f51e3156ed4b90dd45d5620346bfe1df8f/diffusion_models/minimax_h3_image_pruned_int8_convrot.safetensors": "83eb140f1ff95c068f8a6886e6d3f3d0d4ab2e07bb2fe6d2ef992a51146ee622",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/4cc1d817b6184899b41293954329f576cb5ae86b/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors": "35a88d51044231fe332301d7a62aa81e3f2cba62febeb446e2c1e3e0ef76f2c6",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3-Image/resolve/0bb149f51e3156ed4b90dd45d5620346bfe1df8f/vae/minimax_h3_image_vae_fp16.safetensors": "d80e9c2e5cfc9844869961ff5a58c9a9e52182df6bfb30b26018dd7f348721af",
+          "https://civitai.com/models/2463936": "34245b586b672f511072ee669e2f984dd456f2d2c272ca19a97323f2d1ce8e73",
+          "https://civitai.com/models/1952560": "2ac3c2ba3ccad1cc22dab7be5a3f8c9a6a6702a8e472ae22708fefea0b00a955",
+          "https://civitai.com/models/1155749": "64b9a003df0580680bf448a29bf3af8a13b40e6cead7f2bc6f80b0a4c254b741",
+          "https://civitai.com/models/789313": "3a6df8f0b5a439a4184b78ee266cf7dbdcf7354f31b419564a8071d6026f2a90",
+          "https://civitai.com/models/878199": "bfc8a51270f74fc7ff1b00d0051a372746d6cc4982e38fbc87bcaa3d602da762",
+          "https://civitai.com/models/886686": "7efbc97188721b1a30f7f18a22c1d7916a664107a584c6dfaa684be7fe64ea5e",
+          "https://civitai.com/models/3059158": "c8a5e31e2eb48bcf8390dde6e885d747c3e30e29bc0e5f374d69b0a4c44226b5"
+        },
+        "controls": {
+          "lora_1": {
+            "min": 0,
+            "max": 1.5,
+            "step": 0.05,
+            "default": 0,
+            "label": "Dragonball Anime Style"
+          },
+          "lora_2": {
+            "min": 0,
+            "max": 1.5,
+            "step": 0.05,
+            "default": 0,
+            "label": "Anime Flat Style"
+          },
+          "lora_3": {
+            "min": 0,
+            "max": 1.5,
+            "step": 0.05,
+            "default": 0,
+            "label": "Hyperdetailed Colored Pencil"
+          },
+          "lora_4": {
+            "min": 0,
+            "max": 1.5,
+            "step": 0.05,
+            "default": 0,
+            "label": "80s Fantasy Movie"
+          },
+          "lora_5": {
+            "min": 0,
+            "max": 1.5,
+            "step": 0.05,
+            "default": 0,
+            "label": "60s Psychedelic Movie"
+          },
+          "lora_6": {
+            "min": 0,
+            "max": 1.5,
+            "step": 0.05,
+            "default": 0,
+            "label": "30s Technicolor Movie"
+          },
+          "lora_7": {
+            "min": 0,
+            "max": 1.5,
+            "step": 0.05,
+            "default": 0,
+            "label": "Studio Biederer"
+          },
+          "do_upscale": {
+            "type": "boolean",
+            "default": false,
+            "label": "High-Res Output"
+          },
+          "upscale_factor": {
+            "min": 1,
+            "max": 4,
+            "step": 0.1,
+            "default": 2,
+            "label": "Output Scale"
+          },
+          "do_downscale": {
+            "type": "boolean",
+            "default": false,
+            "label": "Downscale to 1K"
+          }
+        },
+        "acceptsReferenceImages": {
+          "max": 4,
+          "min": 1,
+          "slotLabels": [
+            "Picture 1 (the one to edit)",
+            "Picture 2",
+            "Picture 3",
+            "Picture 4"
+          ],
+          "imagePlaceholder": "ref_image_{n}",
+          "enabledPlaceholder": "ref_{n}_enabled",
+          "promptPrefixTemplate": ""
+        },
+        "unet": "minimax_h3_image_pruned_int8_convrot.safetensors",
+        "unetUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3-Image/resolve/0bb149f51e3156ed4b90dd45d5620346bfe1df8f/diffusion_models/minimax_h3_image_pruned_int8_convrot.safetensors",
+        "clip": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "clipUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/4cc1d817b6184899b41293954329f576cb5ae86b/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "vae": "minimax_h3_image_vae_fp16.safetensors",
+        "vaeUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3-Image/resolve/0bb149f51e3156ed4b90dd45d5620346bfe1df8f/vae/minimax_h3_image_vae_fp16.safetensors",
+        "lora_1": 0,
+        "lora_2": 0,
+        "lora_3": 0,
+        "lora_4": 0,
+        "lora_5": 0,
+        "lora_6": 0,
+        "lora_7": 0,
+        "do_upscale": false,
+        "upscale_factor": 2,
+        "do_downscale": false,
+        "extraModels": [
+          {
+            "dir": "loras",
+            "url": "https://civitai.com/models/2463936",
+            "filename": "DBStyle_MMH3_V3.safetensors"
+          },
+          {
+            "dir": "loras",
+            "url": "https://civitai.com/models/1952560",
+            "filename": "Minimax Image - Flat Style.safetensors"
+          },
+          {
+            "dir": "loras",
+            "url": "https://civitai.com/models/1155749",
+            "filename": "HyperDetailedPencil_H3.safetensors"
+          },
+          {
+            "dir": "loras",
+            "url": "https://civitai.com/models/789313",
+            "filename": "80sFantasyMovieMiniMaxH3Image.safetensors"
+          },
+          {
+            "dir": "loras",
+            "url": "https://civitai.com/models/878199",
+            "filename": "60sPsychadelicMiniMaxH3Image.safetensors"
+          },
+          {
+            "dir": "loras",
+            "url": "https://civitai.com/models/886686",
+            "filename": "30sTechnicolorMovie_minimaxh3_3339408_epoch_10.safetensors"
+          },
+          {
+            "dir": "loras",
+            "url": "https://civitai.com/models/3059158",
+            "filename": "bierderMiniMaxH3Image.safetensors"
+          }
+        ]
+      }
+    },
+    {
+      "id": "zt",
+      "name": "Z-Image Turbo (NVFP4)",
+      "enabled": true,
+      "template": "sdxl",
+      "promptStyle": "natural",
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/zt.json",
+        "displayModel": "Z-Image Turbo (NVFP4)",
+        "steps": 4,
+        "cfg": 1,
+        "denoise": 1,
+        "template": "sdxl",
+        "promptStyle": "natural",
+        "values": {
+          "quality": ""
+        },
+        "negativePrompt": "",
+        "resolutionOverrides": {
+          "1:1": {
+            "width": 1024,
+            "height": 1024
+          },
+          "16:9": {
+            "width": 1344,
+            "height": 768
+          },
+          "9:16": {
+            "width": 768,
+            "height": 1344
+          },
+          "4:3": {
+            "width": 1152,
+            "height": 896
+          },
+          "3:4": {
+            "width": 896,
+            "height": 1152
+          },
+          "3:2": {
+            "width": 1152,
+            "height": 768
+          },
+          "2:3": {
+            "width": 768,
+            "height": 1152
+          },
+          "21:9": {
+            "width": 1344,
+            "height": 576
+          }
+        },
+        "requirements": {
+          "minVramGB": 12,
+          "recommendedVramGB": 16,
+          "minRamGB": 24,
+          "sizeGB": 13
+        },
+        "checksums": {
+          "https://huggingface.co/Comfy-Org/Z-Image-Turbo/resolve/6fc90a3b1b653e935a0d175e260736de25b84df5/split_files/diffusion_models/z_image_turbo_nvfp4.safetensors": "a553c889dbcb910de4c98293237573219a37007c1074a3f04576646a088bd5c8",
+          "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/main/split_files/text_encoders/qwen_3_4b.safetensors": "6c671498573ac2f7a5501502ccce8d2b08ea6ca2f661c458e708f36b36edfc5a",
+          "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/main/split_files/vae/ae.safetensors": "afc8e28272cd15db3919bacdb6918ce9c1ed22e96cb12c4d5ed0fba823529e38",
+          "https://civitai.com/models/3023306": "0c2919f623d4b31c8a49eb49507c178147b10db30a0a76392fd63de634efbadf",
+          "https://civitai.com/models/2268008": "fd679d15ba836077264ccd9d7137166d626577fa6ce64a982077627ee22d954f",
+          "https://civitai.com/models/2420939": "1fd3c728ade7e1dec52f26ab5f860e7efd57abb06f740788f13b5b68bd94edc2"
+        },
+        "controls": {
+          "steps": {
+            "min": 2,
+            "max": 8,
+            "step": 1
+          },
+          "cfg": {
+            "min": 1,
+            "max": 2.5,
+            "step": 0.5
+          },
+          "lora_1": {
+            "min": 0,
+            "max": 1.5,
+            "step": 0.05,
+            "default": 0,
+            "label": "Pastel Pinup"
+          },
+          "lora_2": {
+            "min": 0,
+            "max": 1.5,
+            "step": 0.05,
+            "default": 0,
+            "label": "Realistic Snapshot v3.5"
+          },
+          "lora_3": {
+            "min": 0,
+            "max": 1.5,
+            "step": 0.05,
+            "default": 0,
+            "label": "Flow DPO Enhancer"
+          },
+          "do_upscale": {
+            "type": "boolean",
+            "default": false,
+            "label": "High-Res Output"
+          },
+          "upscale_factor": {
+            "min": 1,
+            "max": 4,
+            "step": 0.1,
+            "default": 2,
+            "label": "Output Scale"
+          }
+        },
+        "unet": "z_image_turbo_nvfp4.safetensors",
+        "unetUrl": "https://huggingface.co/Comfy-Org/Z-Image-Turbo/resolve/6fc90a3b1b653e935a0d175e260736de25b84df5/split_files/diffusion_models/z_image_turbo_nvfp4.safetensors",
+        "clip": "qwen_3_4b.safetensors",
+        "clipUrl": "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/main/split_files/text_encoders/qwen_3_4b.safetensors",
+        "vae": "ae.safetensors",
+        "vaeUrl": "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/main/split_files/vae/ae.safetensors",
+        "lora_1": 0,
+        "lora_2": 0,
+        "lora_3": 0,
+        "do_upscale": false,
+        "upscale_factor": 2,
+        "extraModels": [
+          {
+            "dir": "loras",
+            "url": "https://civitai.com/models/3023306",
+            "filename": "ZImageTurbo_PastelPinup_kkpinup_r7.safetensors"
+          },
+          {
+            "dir": "loras",
+            "url": "https://civitai.com/models/2268008",
+            "filename": "RealisticSnapShotz-Image-TurboV3.5.safetensors"
+          },
+          {
+            "dir": "loras",
+            "url": "https://civitai.com/models/2420939",
+            "filename": "zit_fdpo_v1.safetensors"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sdxl",
+      "name": "SDXL Base 1.0",
+      "enabled": true,
+      "template": "sdxl",
+      "promptStyle": "natural",
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/sdxl.json",
+        "displayModel": "SDXL Base 1.0",
+        "steps": 25,
+        "cfg": 7,
+        "denoise": 1,
+        "template": "sdxl",
+        "promptStyle": "natural",
+        "values": {
+          "quality": ""
+        },
+        "negativePrompt": "",
+        "resolutionOverrides": {
+          "1:1": {
+            "width": 1024,
+            "height": 1024
+          },
+          "16:9": {
+            "width": 1344,
+            "height": 768
+          },
+          "9:16": {
+            "width": 768,
+            "height": 1344
+          },
+          "4:3": {
+            "width": 1152,
+            "height": 896
+          },
+          "3:4": {
+            "width": 896,
+            "height": 1152
+          },
+          "3:2": {
+            "width": 1152,
+            "height": 768
+          },
+          "2:3": {
+            "width": 768,
+            "height": 1152
+          },
+          "21:9": {
+            "width": 1344,
+            "height": 576
+          }
+        },
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 12,
+          "minRamGB": 16,
+          "sizeGB": 7
+        },
+        "checksums": {
+          "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/main/sd_xl_base_1.0.safetensors": "31e35c80fc4829d14f90153f4c74cd59c90b779f6afe05a74cd6120b893f7e5b"
+        },
+        "controls": {
+          "steps": {
+            "min": 12,
+            "max": 50,
+            "step": 1
+          },
+          "cfg": {
+            "min": 1,
+            "max": 12,
+            "step": 0.5
+          },
+          "do_upscale": {
+            "type": "boolean",
+            "default": false,
+            "label": "High-Res Output"
+          },
+          "upscale_factor": {
+            "min": 1,
+            "max": 4,
+            "step": 0.1,
+            "default": 2,
+            "label": "Output Scale"
+          }
+        },
+        "checkpoint": "sd_xl_base_1.0.safetensors",
+        "checkpointUrl": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/main/sd_xl_base_1.0.safetensors",
+        "do_upscale": false,
+        "upscale_factor": 2
+      }
+    },
+    {
+      "id": "h3-open-t2v",
+      "name": "MiniMax H3 Open (Ref2VA Turbo) · Text to Video",
+      "enabled": true,
+      "template": "sdxl",
+      "promptStyle": "natural",
+      "video": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/h3-open-t2v.json",
+        "displayModel": "MiniMax H3 Open (Ref2VA Turbo)",
+        "unet": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+        "unetUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+        "clip": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "clipUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/4cc1d817b6184899b41293954329f576cb5ae86b/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "vae": "minimax_h3_video_vae_fp16.safetensors",
+        "vaeUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_video_vae_fp16.safetensors",
+        "extraModels": [
+          {
+            "dir": "vae",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_audio_vae_fp32.safetensors",
+            "filename": "minimax_h3_audio_vae_fp32.safetensors"
+          },
+          {
+            "dir": "loras",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/loras/minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors",
+            "filename": "minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors"
+          }
+        ],
+        "steps": 8,
+        "cfg": 1,
+        "denoise": 1,
+        "template": "sdxl",
+        "promptStyle": "natural",
+        "values": {
+          "quality": ""
+        },
+        "negativePrompt": "",
+        "defaultResolutionTier": 0,
+        "resolutionOptions": [
+          {
+            "label": "480p",
+            "aspects": {
+              "16:9": {
+                "width": 832,
+                "height": 480
+              },
+              "9:16": {
+                "width": 480,
+                "height": 832
+              },
+              "1:1": {
+                "width": 640,
+                "height": 640
+              },
+              "4:3": {
+                "width": 736,
+                "height": 544
+              },
+              "3:4": {
+                "width": 544,
+                "height": 736
+              },
+              "21:9": {
+                "width": 960,
+                "height": 416
+              }
+            }
+          },
+          {
+            "label": "720p",
+            "aspects": {
+              "16:9": {
+                "width": 1280,
+                "height": 704
+              },
+              "9:16": {
+                "width": 704,
+                "height": 1280
+              },
+              "1:1": {
+                "width": 960,
+                "height": 960
+              },
+              "4:3": {
+                "width": 1088,
+                "height": 832
+              },
+              "3:4": {
+                "width": 832,
+                "height": 1088
+              },
+              "21:9": {
+                "width": 1472,
+                "height": 640
+              }
+            }
+          },
+          {
+            "label": "768p",
+            "aspects": {
+              "16:9": {
+                "width": 1344,
+                "height": 768
+              },
+              "9:16": {
+                "width": 768,
+                "height": 1344
+              },
+              "1:1": {
+                "width": 1024,
+                "height": 1024
+              },
+              "4:3": {
+                "width": 1152,
+                "height": 864
+              },
+              "3:4": {
+                "width": 864,
+                "height": 1152
+              },
+              "21:9": {
+                "width": 1536,
+                "height": 640
+              }
+            }
+          }
+        ],
+        "supportsDialogue": true,
+        "dialogueFormat": {
+          "placement": "section",
+          "template": "The character speaks {deliveryWord}: \"{dialogue}\""
+        },
+        "supportsLoop": true,
+        "controls": {
+          "steps": {
+            "min": 4,
+            "max": 20,
+            "step": 1
+          }
+        },
+        "requirements": {
+          "minVramGB": 12,
+          "recommendedVramGB": 16,
+          "minRamGB": 32,
+          "sizeGB": 40
+        },
+        "checksums": {
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors": "9255f52b6677845ad238f20dfaafa94727053694127ab7f255c048f0f9365779",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/4cc1d817b6184899b41293954329f576cb5ae86b/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors": "35a88d51044231fe332301d7a62aa81e3f2cba62febeb446e2c1e3e0ef76f2c6",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_video_vae_fp16.safetensors": "7c1f131492e7eddacaac9069a61b81bdd39de5cc96561e677c5eab1cdce5e522",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_audio_vae_fp32.safetensors": "8e505d95dd1561d47abd43d4238fd40d9bb1ae9e147ed0a4cba778d76ae4db48",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/loras/minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors": "693f41129785f31a820d32100b698cdcc42182c27c291f37f47d1ca5f38f5c20"
+        },
+        "resolutionOverrides": {
+          "16:9": {
+            "width": 832,
+            "height": 480
+          },
+          "9:16": {
+            "width": 480,
+            "height": 832
+          },
+          "1:1": {
+            "width": 640,
+            "height": 640
+          },
+          "4:3": {
+            "width": 736,
+            "height": 544
+          },
+          "3:4": {
+            "width": 544,
+            "height": 736
+          },
+          "21:9": {
+            "width": 960,
+            "height": 416
+          }
+        }
+      }
+    },
+    {
+      "id": "h3-open-i2v",
+      "name": "MiniMax H3 Open (Ref2VA Turbo) · Image / First-Last Frame",
+      "enabled": true,
+      "template": "sdxl",
+      "promptStyle": "natural",
+      "video": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/h3-open-i2v.json",
+        "displayModel": "MiniMax H3 Open (Ref2VA Turbo)",
+        "unet": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+        "unetUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+        "clip": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "clipUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/4cc1d817b6184899b41293954329f576cb5ae86b/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "vae": "minimax_h3_video_vae_fp16.safetensors",
+        "vaeUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_video_vae_fp16.safetensors",
+        "extraModels": [
+          {
+            "dir": "vae",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_audio_vae_fp32.safetensors",
+            "filename": "minimax_h3_audio_vae_fp32.safetensors"
+          },
+          {
+            "dir": "loras",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/loras/minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors",
+            "filename": "minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors"
+          }
+        ],
+        "steps": 8,
+        "cfg": 1,
+        "denoise": 1,
+        "template": "sdxl",
+        "promptStyle": "natural",
+        "values": {
+          "quality": ""
+        },
+        "negativePrompt": "",
+        "defaultResolutionTier": 0,
+        "resolutionOptions": [
+          {
+            "label": "480p",
+            "aspects": {
+              "16:9": {
+                "width": 832,
+                "height": 480
+              },
+              "9:16": {
+                "width": 480,
+                "height": 832
+              },
+              "1:1": {
+                "width": 640,
+                "height": 640
+              },
+              "4:3": {
+                "width": 736,
+                "height": 544
+              },
+              "3:4": {
+                "width": 544,
+                "height": 736
+              },
+              "21:9": {
+                "width": 960,
+                "height": 416
+              }
+            }
+          },
+          {
+            "label": "720p",
+            "aspects": {
+              "16:9": {
+                "width": 1280,
+                "height": 704
+              },
+              "9:16": {
+                "width": 704,
+                "height": 1280
+              },
+              "1:1": {
+                "width": 960,
+                "height": 960
+              },
+              "4:3": {
+                "width": 1088,
+                "height": 832
+              },
+              "3:4": {
+                "width": 832,
+                "height": 1088
+              },
+              "21:9": {
+                "width": 1472,
+                "height": 640
+              }
+            }
+          },
+          {
+            "label": "768p",
+            "aspects": {
+              "16:9": {
+                "width": 1344,
+                "height": 768
+              },
+              "9:16": {
+                "width": 768,
+                "height": 1344
+              },
+              "1:1": {
+                "width": 1024,
+                "height": 1024
+              },
+              "4:3": {
+                "width": 1152,
+                "height": 864
+              },
+              "3:4": {
+                "width": 864,
+                "height": 1152
+              },
+              "21:9": {
+                "width": 1536,
+                "height": 640
+              }
+            }
+          }
+        ],
+        "supportsDialogue": true,
+        "dialogueFormat": {
+          "placement": "section",
+          "template": "The character speaks {deliveryWord}: \"{dialogue}\""
+        },
+        "controls": {
+          "steps": {
+            "min": 4,
+            "max": 20,
+            "step": 1
+          }
+        },
+        "requirements": {
+          "minVramGB": 12,
+          "recommendedVramGB": 16,
+          "minRamGB": 32,
+          "sizeGB": 40
+        },
+        "checksums": {
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors": "9255f52b6677845ad238f20dfaafa94727053694127ab7f255c048f0f9365779",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/4cc1d817b6184899b41293954329f576cb5ae86b/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors": "35a88d51044231fe332301d7a62aa81e3f2cba62febeb446e2c1e3e0ef76f2c6",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_video_vae_fp16.safetensors": "7c1f131492e7eddacaac9069a61b81bdd39de5cc96561e677c5eab1cdce5e522",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_audio_vae_fp32.safetensors": "8e505d95dd1561d47abd43d4238fd40d9bb1ae9e147ed0a4cba778d76ae4db48",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/loras/minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors": "693f41129785f31a820d32100b698cdcc42182c27c291f37f47d1ca5f38f5c20"
+        },
+        "acceptsReferenceImages": {
+          "min": 1,
+          "max": 2,
+          "imagePlaceholder": "ref_image_{n}",
+          "slotLabels": [
+            "First Frame",
+            "Last Frame (Optional)"
+          ]
+        },
+        "resolutionOverrides": {
+          "16:9": {
+            "width": 832,
+            "height": 480
+          },
+          "9:16": {
+            "width": 480,
+            "height": 832
+          },
+          "1:1": {
+            "width": 640,
+            "height": 640
+          },
+          "4:3": {
+            "width": 736,
+            "height": 544
+          },
+          "3:4": {
+            "width": 544,
+            "height": 736
+          },
+          "21:9": {
+            "width": 960,
+            "height": 416
+          }
+        }
+      }
+    },
+    {
+      "id": "h3-open-ref2v",
+      "name": "MiniMax H3 Open (Ref2VA Turbo) · Reference to Video",
+      "enabled": true,
+      "template": "sdxl",
+      "promptStyle": "natural",
+      "video": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/h3-open-ref2v.json",
+        "displayModel": "MiniMax H3 Open (Ref2VA Turbo)",
+        "unet": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+        "unetUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+        "clip": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "clipUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/4cc1d817b6184899b41293954329f576cb5ae86b/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "vae": "minimax_h3_video_vae_fp16.safetensors",
+        "vaeUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_video_vae_fp16.safetensors",
+        "extraModels": [
+          {
+            "dir": "vae",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_audio_vae_fp32.safetensors",
+            "filename": "minimax_h3_audio_vae_fp32.safetensors"
+          },
+          {
+            "dir": "loras",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/loras/minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors",
+            "filename": "minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors"
+          }
+        ],
+        "steps": 8,
+        "cfg": 1,
+        "denoise": 1,
+        "template": "sdxl",
+        "promptStyle": "natural",
+        "values": {
+          "quality": ""
+        },
+        "negativePrompt": "",
+        "defaultResolutionTier": 0,
+        "resolutionOptions": [
+          {
+            "label": "480p",
+            "aspects": {
+              "16:9": {
+                "width": 832,
+                "height": 480
+              },
+              "9:16": {
+                "width": 480,
+                "height": 832
+              },
+              "1:1": {
+                "width": 640,
+                "height": 640
+              },
+              "4:3": {
+                "width": 736,
+                "height": 544
+              },
+              "3:4": {
+                "width": 544,
+                "height": 736
+              },
+              "21:9": {
+                "width": 960,
+                "height": 416
+              }
+            }
+          },
+          {
+            "label": "720p",
+            "aspects": {
+              "16:9": {
+                "width": 1280,
+                "height": 704
+              },
+              "9:16": {
+                "width": 704,
+                "height": 1280
+              },
+              "1:1": {
+                "width": 960,
+                "height": 960
+              },
+              "4:3": {
+                "width": 1088,
+                "height": 832
+              },
+              "3:4": {
+                "width": 832,
+                "height": 1088
+              },
+              "21:9": {
+                "width": 1472,
+                "height": 640
+              }
+            }
+          },
+          {
+            "label": "768p",
+            "aspects": {
+              "16:9": {
+                "width": 1344,
+                "height": 768
+              },
+              "9:16": {
+                "width": 768,
+                "height": 1344
+              },
+              "1:1": {
+                "width": 1024,
+                "height": 1024
+              },
+              "4:3": {
+                "width": 1152,
+                "height": 864
+              },
+              "3:4": {
+                "width": 864,
+                "height": 1152
+              },
+              "21:9": {
+                "width": 1536,
+                "height": 640
+              }
+            }
+          }
+        ],
+        "supportsDialogue": true,
+        "dialogueFormat": {
+          "placement": "section",
+          "template": "The character speaks {deliveryWord}: \"{dialogue}\""
+        },
+        "controls": {
+          "steps": {
+            "min": 4,
+            "max": 20,
+            "step": 1
+          }
+        },
+        "requirements": {
+          "minVramGB": 12,
+          "recommendedVramGB": 16,
+          "minRamGB": 32,
+          "sizeGB": 40
+        },
+        "checksums": {
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors": "9255f52b6677845ad238f20dfaafa94727053694127ab7f255c048f0f9365779",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/4cc1d817b6184899b41293954329f576cb5ae86b/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors": "35a88d51044231fe332301d7a62aa81e3f2cba62febeb446e2c1e3e0ef76f2c6",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_video_vae_fp16.safetensors": "7c1f131492e7eddacaac9069a61b81bdd39de5cc96561e677c5eab1cdce5e522",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_audio_vae_fp32.safetensors": "8e505d95dd1561d47abd43d4238fd40d9bb1ae9e147ed0a4cba778d76ae4db48",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/loras/minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors": "693f41129785f31a820d32100b698cdcc42182c27c291f37f47d1ca5f38f5c20"
+        },
+        "acceptsReferenceImages": {
+          "min": 1,
+          "max": 4,
+          "imagePlaceholder": "ref_image_{n}",
+          "slotLabels": [
+            "Picture 1",
+            "Picture 2",
+            "Picture 3",
+            "Picture 4"
+          ]
+        },
+        "resolutionOverrides": {
+          "16:9": {
+            "width": 832,
+            "height": 480
+          },
+          "9:16": {
+            "width": 480,
+            "height": 832
+          },
+          "1:1": {
+            "width": 640,
+            "height": 640
+          },
+          "4:3": {
+            "width": 736,
+            "height": 544
+          },
+          "3:4": {
+            "width": 544,
+            "height": 736
+          },
+          "21:9": {
+            "width": 960,
+            "height": 416
+          }
+        }
+      }
+    },
+    {
+      "id": "mini-edit-2k",
+      "name": "MiniMax H3 Image · References 2K",
+      "enabled": true,
+      "template": "sdxl",
+      "promptStyle": "natural",
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/mini-edit.json",
+        "displayModel": "MiniMax H3 Image",
+        "steps": 6,
+        "cfg": 1,
+        "denoise": 1,
+        "template": "sdxl",
+        "promptStyle": "natural",
+        "values": {
+          "quality": ""
+        },
+        "negativePrompt": "",
+        "resolutionOverrides": {
+          "1:1": {
+            "width": 2048,
+            "height": 2048
+          },
+          "16:9": {
+            "width": 2048,
+            "height": 1152
+          },
+          "9:16": {
+            "width": 1152,
+            "height": 2048
+          },
+          "4:3": {
+            "width": 2048,
+            "height": 1536
+          },
+          "3:4": {
+            "width": 1536,
+            "height": 2048
+          },
+          "3:2": {
+            "width": 2048,
+            "height": 1376
+          },
+          "2:3": {
+            "width": 1376,
+            "height": 2048
+          },
+          "21:9": {
+            "width": 2048,
+            "height": 864
+          }
+        },
+        "requirements": {
+          "sizeGB": 45.2,
+          "minRamGB": 32,
+          "minVramGB": 12,
+          "recommendedVramGB": 16
+        },
+        "checksums": {
+          "https://huggingface.co/Comfy-Org/MiniMax-H3-Image/resolve/0bb149f51e3156ed4b90dd45d5620346bfe1df8f/diffusion_models/minimax_h3_image_pruned_int8_convrot.safetensors": "83eb140f1ff95c068f8a6886e6d3f3d0d4ab2e07bb2fe6d2ef992a51146ee622",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/4cc1d817b6184899b41293954329f576cb5ae86b/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors": "35a88d51044231fe332301d7a62aa81e3f2cba62febeb446e2c1e3e0ef76f2c6",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3-Image/resolve/0bb149f51e3156ed4b90dd45d5620346bfe1df8f/vae/minimax_h3_image_vae_fp16.safetensors": "d80e9c2e5cfc9844869961ff5a58c9a9e52182df6bfb30b26018dd7f348721af",
+          "https://civitai.com/models/2463936": "34245b586b672f511072ee669e2f984dd456f2d2c272ca19a97323f2d1ce8e73",
+          "https://civitai.com/models/1952560": "2ac3c2ba3ccad1cc22dab7be5a3f8c9a6a6702a8e472ae22708fefea0b00a955",
+          "https://civitai.com/models/1155749": "64b9a003df0580680bf448a29bf3af8a13b40e6cead7f2bc6f80b0a4c254b741",
+          "https://civitai.com/models/789313": "3a6df8f0b5a439a4184b78ee266cf7dbdcf7354f31b419564a8071d6026f2a90",
+          "https://civitai.com/models/878199": "bfc8a51270f74fc7ff1b00d0051a372746d6cc4982e38fbc87bcaa3d602da762",
+          "https://civitai.com/models/886686": "7efbc97188721b1a30f7f18a22c1d7916a664107a584c6dfaa684be7fe64ea5e",
+          "https://civitai.com/models/3059158": "c8a5e31e2eb48bcf8390dde6e885d747c3e30e29bc0e5f374d69b0a4c44226b5"
+        },
+        "controls": {
+          "lora_1": {
+            "min": 0,
+            "max": 1.5,
+            "step": 0.05,
+            "default": 0,
+            "label": "Dragonball Anime Style"
+          },
+          "lora_2": {
+            "min": 0,
+            "max": 1.5,
+            "step": 0.05,
+            "default": 0,
+            "label": "Anime Flat Style"
+          },
+          "lora_3": {
+            "min": 0,
+            "max": 1.5,
+            "step": 0.05,
+            "default": 0,
+            "label": "Hyperdetailed Colored Pencil"
+          },
+          "lora_4": {
+            "min": 0,
+            "max": 1.5,
+            "step": 0.05,
+            "default": 0,
+            "label": "80s Fantasy Movie"
+          },
+          "lora_5": {
+            "min": 0,
+            "max": 1.5,
+            "step": 0.05,
+            "default": 0,
+            "label": "60s Psychedelic Movie"
+          },
+          "lora_6": {
+            "min": 0,
+            "max": 1.5,
+            "step": 0.05,
+            "default": 0,
+            "label": "30s Technicolor Movie"
+          },
+          "lora_7": {
+            "min": 0,
+            "max": 1.5,
+            "step": 0.05,
+            "default": 0,
+            "label": "Studio Biederer"
+          },
+          "do_upscale": {
+            "type": "boolean",
+            "default": false,
+            "label": "High-Res Output"
+          },
+          "upscale_factor": {
+            "min": 1,
+            "max": 4,
+            "step": 0.1,
+            "default": 2,
+            "label": "Output Scale"
+          },
+          "do_downscale": {
+            "type": "boolean",
+            "default": false,
+            "label": "Downscale to 1K"
+          }
+        },
+        "acceptsReferenceImages": {
+          "max": 4,
+          "min": 1,
+          "slotLabels": [
+            "Picture 1 (the one to edit)",
+            "Picture 2",
+            "Picture 3",
+            "Picture 4"
+          ],
+          "imagePlaceholder": "ref_image_{n}",
+          "enabledPlaceholder": "ref_{n}_enabled",
+          "promptPrefixTemplate": ""
+        },
+        "unet": "minimax_h3_image_pruned_int8_convrot.safetensors",
+        "unetUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3-Image/resolve/0bb149f51e3156ed4b90dd45d5620346bfe1df8f/diffusion_models/minimax_h3_image_pruned_int8_convrot.safetensors",
+        "clip": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "clipUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/4cc1d817b6184899b41293954329f576cb5ae86b/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "vae": "minimax_h3_image_vae_fp16.safetensors",
+        "vaeUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3-Image/resolve/0bb149f51e3156ed4b90dd45d5620346bfe1df8f/vae/minimax_h3_image_vae_fp16.safetensors",
+        "lora_1": 0,
+        "lora_2": 0,
+        "lora_3": 0,
+        "lora_4": 0,
+        "lora_5": 0,
+        "lora_6": 0,
+        "lora_7": 0,
+        "do_upscale": false,
+        "upscale_factor": 2,
+        "do_downscale": false,
+        "extraModels": [
+          {
+            "dir": "loras",
+            "url": "https://civitai.com/models/2463936",
+            "filename": "DBStyle_MMH3_V3.safetensors"
+          },
+          {
+            "dir": "loras",
+            "url": "https://civitai.com/models/1952560",
+            "filename": "Minimax Image - Flat Style.safetensors"
+          },
+          {
+            "dir": "loras",
+            "url": "https://civitai.com/models/1155749",
+            "filename": "HyperDetailedPencil_H3.safetensors"
+          },
+          {
+            "dir": "loras",
+            "url": "https://civitai.com/models/789313",
+            "filename": "80sFantasyMovieMiniMaxH3Image.safetensors"
+          },
+          {
+            "dir": "loras",
+            "url": "https://civitai.com/models/878199",
+            "filename": "60sPsychadelicMiniMaxH3Image.safetensors"
+          },
+          {
+            "dir": "loras",
+            "url": "https://civitai.com/models/886686",
+            "filename": "30sTechnicolorMovie_minimaxh3_3339408_epoch_10.safetensors"
+          },
+          {
+            "dir": "loras",
+            "url": "https://civitai.com/models/3059158",
+            "filename": "bierderMiniMaxH3Image.safetensors"
+          }
+        ]
+      }
+    },
+    {
+      "id": "zt-2k",
+      "name": "Z-Image Turbo (NVFP4) 2K",
+      "enabled": true,
+      "template": "sdxl",
+      "promptStyle": "natural",
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/zt.json",
+        "displayModel": "Z-Image Turbo (NVFP4)",
+        "steps": 4,
+        "cfg": 1,
+        "denoise": 1,
+        "template": "sdxl",
+        "promptStyle": "natural",
+        "values": {
+          "quality": ""
+        },
+        "negativePrompt": "",
+        "resolutionOverrides": {
+          "1:1": {
+            "width": 2048,
+            "height": 2048
+          },
+          "16:9": {
+            "width": 2048,
+            "height": 1152
+          },
+          "9:16": {
+            "width": 1152,
+            "height": 2048
+          },
+          "4:3": {
+            "width": 2048,
+            "height": 1536
+          },
+          "3:4": {
+            "width": 1536,
+            "height": 2048
+          },
+          "3:2": {
+            "width": 2048,
+            "height": 1376
+          },
+          "2:3": {
+            "width": 1376,
+            "height": 2048
+          },
+          "21:9": {
+            "width": 2048,
+            "height": 864
+          }
+        },
+        "requirements": {
+          "minVramGB": 12,
+          "recommendedVramGB": 16,
+          "minRamGB": 24,
+          "sizeGB": 13
+        },
+        "checksums": {
+          "https://huggingface.co/Comfy-Org/Z-Image-Turbo/resolve/6fc90a3b1b653e935a0d175e260736de25b84df5/split_files/diffusion_models/z_image_turbo_nvfp4.safetensors": "a553c889dbcb910de4c98293237573219a37007c1074a3f04576646a088bd5c8",
+          "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/main/split_files/text_encoders/qwen_3_4b.safetensors": "6c671498573ac2f7a5501502ccce8d2b08ea6ca2f661c458e708f36b36edfc5a",
+          "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/main/split_files/vae/ae.safetensors": "afc8e28272cd15db3919bacdb6918ce9c1ed22e96cb12c4d5ed0fba823529e38",
+          "https://civitai.com/models/3023306": "0c2919f623d4b31c8a49eb49507c178147b10db30a0a76392fd63de634efbadf",
+          "https://civitai.com/models/2268008": "fd679d15ba836077264ccd9d7137166d626577fa6ce64a982077627ee22d954f",
+          "https://civitai.com/models/2420939": "1fd3c728ade7e1dec52f26ab5f860e7efd57abb06f740788f13b5b68bd94edc2"
+        },
+        "controls": {
+          "steps": {
+            "min": 2,
+            "max": 8,
+            "step": 1
+          },
+          "cfg": {
+            "min": 1,
+            "max": 2.5,
+            "step": 0.5
+          },
+          "lora_1": {
+            "min": 0,
+            "max": 1.5,
+            "step": 0.05,
+            "default": 0,
+            "label": "Pastel Pinup"
+          },
+          "lora_2": {
+            "min": 0,
+            "max": 1.5,
+            "step": 0.05,
+            "default": 0,
+            "label": "Realistic Snapshot v3.5"
+          },
+          "lora_3": {
+            "min": 0,
+            "max": 1.5,
+            "step": 0.05,
+            "default": 0,
+            "label": "Flow DPO Enhancer"
+          },
+          "do_upscale": {
+            "type": "boolean",
+            "default": false,
+            "label": "High-Res Output"
+          },
+          "upscale_factor": {
+            "min": 1,
+            "max": 4,
+            "step": 0.1,
+            "default": 2,
+            "label": "Output Scale"
+          }
+        },
+        "unet": "z_image_turbo_nvfp4.safetensors",
+        "unetUrl": "https://huggingface.co/Comfy-Org/Z-Image-Turbo/resolve/6fc90a3b1b653e935a0d175e260736de25b84df5/split_files/diffusion_models/z_image_turbo_nvfp4.safetensors",
+        "clip": "qwen_3_4b.safetensors",
+        "clipUrl": "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/main/split_files/text_encoders/qwen_3_4b.safetensors",
+        "vae": "ae.safetensors",
+        "vaeUrl": "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/main/split_files/vae/ae.safetensors",
+        "lora_1": 0,
+        "lora_2": 0,
+        "lora_3": 0,
+        "do_upscale": false,
+        "upscale_factor": 2,
+        "extraModels": [
+          {
+            "dir": "loras",
+            "url": "https://civitai.com/models/3023306",
+            "filename": "ZImageTurbo_PastelPinup_kkpinup_r7.safetensors"
+          },
+          {
+            "dir": "loras",
+            "url": "https://civitai.com/models/2268008",
+            "filename": "RealisticSnapShotz-Image-TurboV3.5.safetensors"
+          },
+          {
+            "dir": "loras",
+            "url": "https://civitai.com/models/2420939",
+            "filename": "zit_fdpo_v1.safetensors"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sdxl-2k",
+      "name": "SDXL Base 1.0 2K",
+      "enabled": true,
+      "template": "sdxl",
+      "promptStyle": "natural",
+      "image": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/sdxl.json",
+        "displayModel": "SDXL Base 1.0",
+        "steps": 25,
+        "cfg": 7,
+        "denoise": 1,
+        "template": "sdxl",
+        "promptStyle": "natural",
+        "values": {
+          "quality": ""
+        },
+        "negativePrompt": "",
+        "resolutionOverrides": {
+          "1:1": {
+            "width": 2048,
+            "height": 2048
+          },
+          "16:9": {
+            "width": 2048,
+            "height": 1152
+          },
+          "9:16": {
+            "width": 1152,
+            "height": 2048
+          },
+          "4:3": {
+            "width": 2048,
+            "height": 1536
+          },
+          "3:4": {
+            "width": 1536,
+            "height": 2048
+          },
+          "3:2": {
+            "width": 2048,
+            "height": 1376
+          },
+          "2:3": {
+            "width": 1376,
+            "height": 2048
+          },
+          "21:9": {
+            "width": 2048,
+            "height": 864
+          }
+        },
+        "requirements": {
+          "minVramGB": 8,
+          "recommendedVramGB": 12,
+          "minRamGB": 16,
+          "sizeGB": 7
+        },
+        "checksums": {
+          "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/main/sd_xl_base_1.0.safetensors": "31e35c80fc4829d14f90153f4c74cd59c90b779f6afe05a74cd6120b893f7e5b"
+        },
+        "controls": {
+          "steps": {
+            "min": 12,
+            "max": 50,
+            "step": 1
+          },
+          "cfg": {
+            "min": 1,
+            "max": 12,
+            "step": 0.5
+          },
+          "do_upscale": {
+            "type": "boolean",
+            "default": false,
+            "label": "High-Res Output"
+          },
+          "upscale_factor": {
+            "min": 1,
+            "max": 4,
+            "step": 0.1,
+            "default": 2,
+            "label": "Output Scale"
+          }
+        },
+        "checkpoint": "sd_xl_base_1.0.safetensors",
+        "checkpointUrl": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/main/sd_xl_base_1.0.safetensors",
+        "do_upscale": false,
+        "upscale_factor": 2
+      }
+    },
+    {
+      "id": "h3-open-t2v-silent",
+      "name": "MiniMax H3 Open (Ref2VA Turbo) · Text to Video 480p Silent",
+      "enabled": true,
+      "template": "sdxl",
+      "promptStyle": "natural",
+      "video": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/h3-open-t2v-silent.json",
+        "displayModel": "MiniMax H3 Open (Ref2VA Turbo)",
+        "unet": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+        "unetUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+        "clip": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "clipUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/4cc1d817b6184899b41293954329f576cb5ae86b/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "vae": "minimax_h3_video_vae_fp16.safetensors",
+        "vaeUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_video_vae_fp16.safetensors",
+        "extraModels": [
+          {
+            "dir": "vae",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_audio_vae_fp32.safetensors",
+            "filename": "minimax_h3_audio_vae_fp32.safetensors"
+          },
+          {
+            "dir": "loras",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/loras/minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors",
+            "filename": "minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors"
+          }
+        ],
+        "steps": 8,
+        "cfg": 1,
+        "denoise": 1,
+        "template": "sdxl",
+        "promptStyle": "natural",
+        "values": {
+          "quality": ""
+        },
+        "negativePrompt": "",
+        "defaultResolutionTier": 0,
+        "resolutionOptions": [
+          {
+            "label": "480p",
+            "aspects": {
+              "16:9": {
+                "width": 832,
+                "height": 480
+              },
+              "9:16": {
+                "width": 480,
+                "height": 832
+              },
+              "1:1": {
+                "width": 640,
+                "height": 640
+              },
+              "4:3": {
+                "width": 736,
+                "height": 544
+              },
+              "3:4": {
+                "width": 544,
+                "height": 736
+              },
+              "21:9": {
+                "width": 960,
+                "height": 416
+              }
+            }
+          }
+        ],
+        "supportsDialogue": true,
+        "dialogueFormat": {
+          "placement": "section",
+          "template": "The character speaks {deliveryWord}: \"{dialogue}\""
+        },
+        "supportsLoop": true,
+        "controls": {
+          "steps": {
+            "min": 4,
+            "max": 20,
+            "step": 1
+          }
+        },
+        "requirements": {
+          "minVramGB": 12,
+          "recommendedVramGB": 16,
+          "minRamGB": 32,
+          "sizeGB": 40
+        },
+        "checksums": {
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors": "9255f52b6677845ad238f20dfaafa94727053694127ab7f255c048f0f9365779",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/4cc1d817b6184899b41293954329f576cb5ae86b/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors": "35a88d51044231fe332301d7a62aa81e3f2cba62febeb446e2c1e3e0ef76f2c6",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_video_vae_fp16.safetensors": "7c1f131492e7eddacaac9069a61b81bdd39de5cc96561e677c5eab1cdce5e522",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_audio_vae_fp32.safetensors": "8e505d95dd1561d47abd43d4238fd40d9bb1ae9e147ed0a4cba778d76ae4db48",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/loras/minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors": "693f41129785f31a820d32100b698cdcc42182c27c291f37f47d1ca5f38f5c20"
+        },
+        "resolutionOverrides": {
+          "16:9": {
+            "width": 832,
+            "height": 480
+          },
+          "9:16": {
+            "width": 480,
+            "height": 832
+          },
+          "1:1": {
+            "width": 640,
+            "height": 640
+          },
+          "4:3": {
+            "width": 736,
+            "height": 544
+          },
+          "3:4": {
+            "width": 544,
+            "height": 736
+          },
+          "21:9": {
+            "width": 960,
+            "height": 416
+          }
+        }
+      }
+    },
+    {
+      "id": "h3-open-t2v-720p",
+      "name": "MiniMax H3 Open (Ref2VA Turbo) · Text to Video 720p",
+      "enabled": true,
+      "template": "sdxl",
+      "promptStyle": "natural",
+      "video": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/h3-open-t2v.json",
+        "displayModel": "MiniMax H3 Open (Ref2VA Turbo)",
+        "unet": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+        "unetUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+        "clip": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "clipUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/4cc1d817b6184899b41293954329f576cb5ae86b/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "vae": "minimax_h3_video_vae_fp16.safetensors",
+        "vaeUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_video_vae_fp16.safetensors",
+        "extraModels": [
+          {
+            "dir": "vae",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_audio_vae_fp32.safetensors",
+            "filename": "minimax_h3_audio_vae_fp32.safetensors"
+          },
+          {
+            "dir": "loras",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/loras/minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors",
+            "filename": "minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors"
+          }
+        ],
+        "steps": 8,
+        "cfg": 1,
+        "denoise": 1,
+        "template": "sdxl",
+        "promptStyle": "natural",
+        "values": {
+          "quality": ""
+        },
+        "negativePrompt": "",
+        "defaultResolutionTier": 0,
+        "resolutionOptions": [
+          {
+            "label": "720p",
+            "aspects": {
+              "16:9": {
+                "width": 1280,
+                "height": 704
+              },
+              "9:16": {
+                "width": 704,
+                "height": 1280
+              },
+              "1:1": {
+                "width": 960,
+                "height": 960
+              },
+              "4:3": {
+                "width": 1088,
+                "height": 832
+              },
+              "3:4": {
+                "width": 832,
+                "height": 1088
+              },
+              "21:9": {
+                "width": 1472,
+                "height": 640
+              }
+            }
+          }
+        ],
+        "supportsDialogue": true,
+        "dialogueFormat": {
+          "placement": "section",
+          "template": "The character speaks {deliveryWord}: \"{dialogue}\""
+        },
+        "supportsLoop": true,
+        "controls": {
+          "steps": {
+            "min": 4,
+            "max": 20,
+            "step": 1
+          }
+        },
+        "requirements": {
+          "minVramGB": 12,
+          "recommendedVramGB": 16,
+          "minRamGB": 32,
+          "sizeGB": 40
+        },
+        "checksums": {
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors": "9255f52b6677845ad238f20dfaafa94727053694127ab7f255c048f0f9365779",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/4cc1d817b6184899b41293954329f576cb5ae86b/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors": "35a88d51044231fe332301d7a62aa81e3f2cba62febeb446e2c1e3e0ef76f2c6",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_video_vae_fp16.safetensors": "7c1f131492e7eddacaac9069a61b81bdd39de5cc96561e677c5eab1cdce5e522",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_audio_vae_fp32.safetensors": "8e505d95dd1561d47abd43d4238fd40d9bb1ae9e147ed0a4cba778d76ae4db48",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/loras/minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors": "693f41129785f31a820d32100b698cdcc42182c27c291f37f47d1ca5f38f5c20"
+        },
+        "resolutionOverrides": {
+          "16:9": {
+            "width": 1280,
+            "height": 704
+          },
+          "9:16": {
+            "width": 704,
+            "height": 1280
+          },
+          "1:1": {
+            "width": 960,
+            "height": 960
+          },
+          "4:3": {
+            "width": 1088,
+            "height": 832
+          },
+          "3:4": {
+            "width": 832,
+            "height": 1088
+          },
+          "21:9": {
+            "width": 1472,
+            "height": 640
+          }
+        }
+      }
+    },
+    {
+      "id": "h3-open-t2v-720p-silent",
+      "name": "MiniMax H3 Open (Ref2VA Turbo) · Text to Video 720p Silent",
+      "enabled": true,
+      "template": "sdxl",
+      "promptStyle": "natural",
+      "video": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/h3-open-t2v-silent.json",
+        "displayModel": "MiniMax H3 Open (Ref2VA Turbo)",
+        "unet": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+        "unetUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+        "clip": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "clipUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/4cc1d817b6184899b41293954329f576cb5ae86b/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "vae": "minimax_h3_video_vae_fp16.safetensors",
+        "vaeUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_video_vae_fp16.safetensors",
+        "extraModels": [
+          {
+            "dir": "vae",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_audio_vae_fp32.safetensors",
+            "filename": "minimax_h3_audio_vae_fp32.safetensors"
+          },
+          {
+            "dir": "loras",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/loras/minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors",
+            "filename": "minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors"
+          }
+        ],
+        "steps": 8,
+        "cfg": 1,
+        "denoise": 1,
+        "template": "sdxl",
+        "promptStyle": "natural",
+        "values": {
+          "quality": ""
+        },
+        "negativePrompt": "",
+        "defaultResolutionTier": 0,
+        "resolutionOptions": [
+          {
+            "label": "720p",
+            "aspects": {
+              "16:9": {
+                "width": 1280,
+                "height": 704
+              },
+              "9:16": {
+                "width": 704,
+                "height": 1280
+              },
+              "1:1": {
+                "width": 960,
+                "height": 960
+              },
+              "4:3": {
+                "width": 1088,
+                "height": 832
+              },
+              "3:4": {
+                "width": 832,
+                "height": 1088
+              },
+              "21:9": {
+                "width": 1472,
+                "height": 640
+              }
+            }
+          }
+        ],
+        "supportsDialogue": true,
+        "dialogueFormat": {
+          "placement": "section",
+          "template": "The character speaks {deliveryWord}: \"{dialogue}\""
+        },
+        "supportsLoop": true,
+        "controls": {
+          "steps": {
+            "min": 4,
+            "max": 20,
+            "step": 1
+          }
+        },
+        "requirements": {
+          "minVramGB": 12,
+          "recommendedVramGB": 16,
+          "minRamGB": 32,
+          "sizeGB": 40
+        },
+        "checksums": {
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors": "9255f52b6677845ad238f20dfaafa94727053694127ab7f255c048f0f9365779",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/4cc1d817b6184899b41293954329f576cb5ae86b/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors": "35a88d51044231fe332301d7a62aa81e3f2cba62febeb446e2c1e3e0ef76f2c6",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_video_vae_fp16.safetensors": "7c1f131492e7eddacaac9069a61b81bdd39de5cc96561e677c5eab1cdce5e522",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_audio_vae_fp32.safetensors": "8e505d95dd1561d47abd43d4238fd40d9bb1ae9e147ed0a4cba778d76ae4db48",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/loras/minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors": "693f41129785f31a820d32100b698cdcc42182c27c291f37f47d1ca5f38f5c20"
+        },
+        "resolutionOverrides": {
+          "16:9": {
+            "width": 1280,
+            "height": 704
+          },
+          "9:16": {
+            "width": 704,
+            "height": 1280
+          },
+          "1:1": {
+            "width": 960,
+            "height": 960
+          },
+          "4:3": {
+            "width": 1088,
+            "height": 832
+          },
+          "3:4": {
+            "width": 832,
+            "height": 1088
+          },
+          "21:9": {
+            "width": 1472,
+            "height": 640
+          }
+        }
+      }
+    },
+    {
+      "id": "h3-open-t2v-768p",
+      "name": "MiniMax H3 Open (Ref2VA Turbo) · Text to Video 768p",
+      "enabled": true,
+      "template": "sdxl",
+      "promptStyle": "natural",
+      "video": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/h3-open-t2v.json",
+        "displayModel": "MiniMax H3 Open (Ref2VA Turbo)",
+        "unet": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+        "unetUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+        "clip": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "clipUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/4cc1d817b6184899b41293954329f576cb5ae86b/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "vae": "minimax_h3_video_vae_fp16.safetensors",
+        "vaeUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_video_vae_fp16.safetensors",
+        "extraModels": [
+          {
+            "dir": "vae",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_audio_vae_fp32.safetensors",
+            "filename": "minimax_h3_audio_vae_fp32.safetensors"
+          },
+          {
+            "dir": "loras",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/loras/minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors",
+            "filename": "minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors"
+          }
+        ],
+        "steps": 8,
+        "cfg": 1,
+        "denoise": 1,
+        "template": "sdxl",
+        "promptStyle": "natural",
+        "values": {
+          "quality": ""
+        },
+        "negativePrompt": "",
+        "defaultResolutionTier": 0,
+        "resolutionOptions": [
+          {
+            "label": "768p",
+            "aspects": {
+              "16:9": {
+                "width": 1344,
+                "height": 768
+              },
+              "9:16": {
+                "width": 768,
+                "height": 1344
+              },
+              "1:1": {
+                "width": 1024,
+                "height": 1024
+              },
+              "4:3": {
+                "width": 1152,
+                "height": 864
+              },
+              "3:4": {
+                "width": 864,
+                "height": 1152
+              },
+              "21:9": {
+                "width": 1536,
+                "height": 640
+              }
+            }
+          }
+        ],
+        "supportsDialogue": true,
+        "dialogueFormat": {
+          "placement": "section",
+          "template": "The character speaks {deliveryWord}: \"{dialogue}\""
+        },
+        "supportsLoop": true,
+        "controls": {
+          "steps": {
+            "min": 4,
+            "max": 20,
+            "step": 1
+          }
+        },
+        "requirements": {
+          "minVramGB": 12,
+          "recommendedVramGB": 16,
+          "minRamGB": 32,
+          "sizeGB": 40
+        },
+        "checksums": {
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors": "9255f52b6677845ad238f20dfaafa94727053694127ab7f255c048f0f9365779",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/4cc1d817b6184899b41293954329f576cb5ae86b/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors": "35a88d51044231fe332301d7a62aa81e3f2cba62febeb446e2c1e3e0ef76f2c6",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_video_vae_fp16.safetensors": "7c1f131492e7eddacaac9069a61b81bdd39de5cc96561e677c5eab1cdce5e522",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_audio_vae_fp32.safetensors": "8e505d95dd1561d47abd43d4238fd40d9bb1ae9e147ed0a4cba778d76ae4db48",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/loras/minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors": "693f41129785f31a820d32100b698cdcc42182c27c291f37f47d1ca5f38f5c20"
+        },
+        "resolutionOverrides": {
+          "16:9": {
+            "width": 1344,
+            "height": 768
+          },
+          "9:16": {
+            "width": 768,
+            "height": 1344
+          },
+          "1:1": {
+            "width": 1024,
+            "height": 1024
+          },
+          "4:3": {
+            "width": 1152,
+            "height": 864
+          },
+          "3:4": {
+            "width": 864,
+            "height": 1152
+          },
+          "21:9": {
+            "width": 1536,
+            "height": 640
+          }
+        }
+      }
+    },
+    {
+      "id": "h3-open-t2v-768p-silent",
+      "name": "MiniMax H3 Open (Ref2VA Turbo) · Text to Video 768p Silent",
+      "enabled": true,
+      "template": "sdxl",
+      "promptStyle": "natural",
+      "video": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/h3-open-t2v-silent.json",
+        "displayModel": "MiniMax H3 Open (Ref2VA Turbo)",
+        "unet": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+        "unetUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+        "clip": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "clipUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/4cc1d817b6184899b41293954329f576cb5ae86b/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "vae": "minimax_h3_video_vae_fp16.safetensors",
+        "vaeUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_video_vae_fp16.safetensors",
+        "extraModels": [
+          {
+            "dir": "vae",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_audio_vae_fp32.safetensors",
+            "filename": "minimax_h3_audio_vae_fp32.safetensors"
+          },
+          {
+            "dir": "loras",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/loras/minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors",
+            "filename": "minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors"
+          }
+        ],
+        "steps": 8,
+        "cfg": 1,
+        "denoise": 1,
+        "template": "sdxl",
+        "promptStyle": "natural",
+        "values": {
+          "quality": ""
+        },
+        "negativePrompt": "",
+        "defaultResolutionTier": 0,
+        "resolutionOptions": [
+          {
+            "label": "768p",
+            "aspects": {
+              "16:9": {
+                "width": 1344,
+                "height": 768
+              },
+              "9:16": {
+                "width": 768,
+                "height": 1344
+              },
+              "1:1": {
+                "width": 1024,
+                "height": 1024
+              },
+              "4:3": {
+                "width": 1152,
+                "height": 864
+              },
+              "3:4": {
+                "width": 864,
+                "height": 1152
+              },
+              "21:9": {
+                "width": 1536,
+                "height": 640
+              }
+            }
+          }
+        ],
+        "supportsDialogue": true,
+        "dialogueFormat": {
+          "placement": "section",
+          "template": "The character speaks {deliveryWord}: \"{dialogue}\""
+        },
+        "supportsLoop": true,
+        "controls": {
+          "steps": {
+            "min": 4,
+            "max": 20,
+            "step": 1
+          }
+        },
+        "requirements": {
+          "minVramGB": 12,
+          "recommendedVramGB": 16,
+          "minRamGB": 32,
+          "sizeGB": 40
+        },
+        "checksums": {
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors": "9255f52b6677845ad238f20dfaafa94727053694127ab7f255c048f0f9365779",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/4cc1d817b6184899b41293954329f576cb5ae86b/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors": "35a88d51044231fe332301d7a62aa81e3f2cba62febeb446e2c1e3e0ef76f2c6",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_video_vae_fp16.safetensors": "7c1f131492e7eddacaac9069a61b81bdd39de5cc96561e677c5eab1cdce5e522",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_audio_vae_fp32.safetensors": "8e505d95dd1561d47abd43d4238fd40d9bb1ae9e147ed0a4cba778d76ae4db48",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/loras/minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors": "693f41129785f31a820d32100b698cdcc42182c27c291f37f47d1ca5f38f5c20"
+        },
+        "resolutionOverrides": {
+          "16:9": {
+            "width": 1344,
+            "height": 768
+          },
+          "9:16": {
+            "width": 768,
+            "height": 1344
+          },
+          "1:1": {
+            "width": 1024,
+            "height": 1024
+          },
+          "4:3": {
+            "width": 1152,
+            "height": 864
+          },
+          "3:4": {
+            "width": 864,
+            "height": 1152
+          },
+          "21:9": {
+            "width": 1536,
+            "height": 640
+          }
+        }
+      }
+    },
+    {
+      "id": "h3-open-i2v-silent",
+      "name": "MiniMax H3 Open (Ref2VA Turbo) · Image / First-Last Frame 480p Silent",
+      "enabled": true,
+      "template": "sdxl",
+      "promptStyle": "natural",
+      "video": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/h3-open-i2v-silent.json",
+        "displayModel": "MiniMax H3 Open (Ref2VA Turbo)",
+        "unet": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+        "unetUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+        "clip": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "clipUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/4cc1d817b6184899b41293954329f576cb5ae86b/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "vae": "minimax_h3_video_vae_fp16.safetensors",
+        "vaeUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_video_vae_fp16.safetensors",
+        "extraModels": [
+          {
+            "dir": "vae",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_audio_vae_fp32.safetensors",
+            "filename": "minimax_h3_audio_vae_fp32.safetensors"
+          },
+          {
+            "dir": "loras",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/loras/minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors",
+            "filename": "minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors"
+          }
+        ],
+        "steps": 8,
+        "cfg": 1,
+        "denoise": 1,
+        "template": "sdxl",
+        "promptStyle": "natural",
+        "values": {
+          "quality": ""
+        },
+        "negativePrompt": "",
+        "defaultResolutionTier": 0,
+        "resolutionOptions": [
+          {
+            "label": "480p",
+            "aspects": {
+              "16:9": {
+                "width": 832,
+                "height": 480
+              },
+              "9:16": {
+                "width": 480,
+                "height": 832
+              },
+              "1:1": {
+                "width": 640,
+                "height": 640
+              },
+              "4:3": {
+                "width": 736,
+                "height": 544
+              },
+              "3:4": {
+                "width": 544,
+                "height": 736
+              },
+              "21:9": {
+                "width": 960,
+                "height": 416
+              }
+            }
+          }
+        ],
+        "supportsDialogue": true,
+        "dialogueFormat": {
+          "placement": "section",
+          "template": "The character speaks {deliveryWord}: \"{dialogue}\""
+        },
+        "controls": {
+          "steps": {
+            "min": 4,
+            "max": 20,
+            "step": 1
+          }
+        },
+        "requirements": {
+          "minVramGB": 12,
+          "recommendedVramGB": 16,
+          "minRamGB": 32,
+          "sizeGB": 40
+        },
+        "checksums": {
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors": "9255f52b6677845ad238f20dfaafa94727053694127ab7f255c048f0f9365779",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/4cc1d817b6184899b41293954329f576cb5ae86b/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors": "35a88d51044231fe332301d7a62aa81e3f2cba62febeb446e2c1e3e0ef76f2c6",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_video_vae_fp16.safetensors": "7c1f131492e7eddacaac9069a61b81bdd39de5cc96561e677c5eab1cdce5e522",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_audio_vae_fp32.safetensors": "8e505d95dd1561d47abd43d4238fd40d9bb1ae9e147ed0a4cba778d76ae4db48",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/loras/minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors": "693f41129785f31a820d32100b698cdcc42182c27c291f37f47d1ca5f38f5c20"
+        },
+        "acceptsReferenceImages": {
+          "min": 1,
+          "max": 2,
+          "imagePlaceholder": "ref_image_{n}",
+          "slotLabels": [
+            "First Frame",
+            "Last Frame (Optional)"
+          ]
+        },
+        "resolutionOverrides": {
+          "16:9": {
+            "width": 832,
+            "height": 480
+          },
+          "9:16": {
+            "width": 480,
+            "height": 832
+          },
+          "1:1": {
+            "width": 640,
+            "height": 640
+          },
+          "4:3": {
+            "width": 736,
+            "height": 544
+          },
+          "3:4": {
+            "width": 544,
+            "height": 736
+          },
+          "21:9": {
+            "width": 960,
+            "height": 416
+          }
+        }
+      }
+    },
+    {
+      "id": "h3-open-i2v-720p",
+      "name": "MiniMax H3 Open (Ref2VA Turbo) · Image / First-Last Frame 720p",
+      "enabled": true,
+      "template": "sdxl",
+      "promptStyle": "natural",
+      "video": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/h3-open-i2v.json",
+        "displayModel": "MiniMax H3 Open (Ref2VA Turbo)",
+        "unet": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+        "unetUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+        "clip": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "clipUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/4cc1d817b6184899b41293954329f576cb5ae86b/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "vae": "minimax_h3_video_vae_fp16.safetensors",
+        "vaeUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_video_vae_fp16.safetensors",
+        "extraModels": [
+          {
+            "dir": "vae",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_audio_vae_fp32.safetensors",
+            "filename": "minimax_h3_audio_vae_fp32.safetensors"
+          },
+          {
+            "dir": "loras",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/loras/minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors",
+            "filename": "minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors"
+          }
+        ],
+        "steps": 8,
+        "cfg": 1,
+        "denoise": 1,
+        "template": "sdxl",
+        "promptStyle": "natural",
+        "values": {
+          "quality": ""
+        },
+        "negativePrompt": "",
+        "defaultResolutionTier": 0,
+        "resolutionOptions": [
+          {
+            "label": "720p",
+            "aspects": {
+              "16:9": {
+                "width": 1280,
+                "height": 704
+              },
+              "9:16": {
+                "width": 704,
+                "height": 1280
+              },
+              "1:1": {
+                "width": 960,
+                "height": 960
+              },
+              "4:3": {
+                "width": 1088,
+                "height": 832
+              },
+              "3:4": {
+                "width": 832,
+                "height": 1088
+              },
+              "21:9": {
+                "width": 1472,
+                "height": 640
+              }
+            }
+          }
+        ],
+        "supportsDialogue": true,
+        "dialogueFormat": {
+          "placement": "section",
+          "template": "The character speaks {deliveryWord}: \"{dialogue}\""
+        },
+        "controls": {
+          "steps": {
+            "min": 4,
+            "max": 20,
+            "step": 1
+          }
+        },
+        "requirements": {
+          "minVramGB": 12,
+          "recommendedVramGB": 16,
+          "minRamGB": 32,
+          "sizeGB": 40
+        },
+        "checksums": {
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors": "9255f52b6677845ad238f20dfaafa94727053694127ab7f255c048f0f9365779",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/4cc1d817b6184899b41293954329f576cb5ae86b/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors": "35a88d51044231fe332301d7a62aa81e3f2cba62febeb446e2c1e3e0ef76f2c6",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_video_vae_fp16.safetensors": "7c1f131492e7eddacaac9069a61b81bdd39de5cc96561e677c5eab1cdce5e522",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_audio_vae_fp32.safetensors": "8e505d95dd1561d47abd43d4238fd40d9bb1ae9e147ed0a4cba778d76ae4db48",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/loras/minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors": "693f41129785f31a820d32100b698cdcc42182c27c291f37f47d1ca5f38f5c20"
+        },
+        "acceptsReferenceImages": {
+          "min": 1,
+          "max": 2,
+          "imagePlaceholder": "ref_image_{n}",
+          "slotLabels": [
+            "First Frame",
+            "Last Frame (Optional)"
+          ]
+        },
+        "resolutionOverrides": {
+          "16:9": {
+            "width": 1280,
+            "height": 704
+          },
+          "9:16": {
+            "width": 704,
+            "height": 1280
+          },
+          "1:1": {
+            "width": 960,
+            "height": 960
+          },
+          "4:3": {
+            "width": 1088,
+            "height": 832
+          },
+          "3:4": {
+            "width": 832,
+            "height": 1088
+          },
+          "21:9": {
+            "width": 1472,
+            "height": 640
+          }
+        }
+      }
+    },
+    {
+      "id": "h3-open-i2v-720p-silent",
+      "name": "MiniMax H3 Open (Ref2VA Turbo) · Image / First-Last Frame 720p Silent",
+      "enabled": true,
+      "template": "sdxl",
+      "promptStyle": "natural",
+      "video": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/h3-open-i2v-silent.json",
+        "displayModel": "MiniMax H3 Open (Ref2VA Turbo)",
+        "unet": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+        "unetUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+        "clip": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "clipUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/4cc1d817b6184899b41293954329f576cb5ae86b/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "vae": "minimax_h3_video_vae_fp16.safetensors",
+        "vaeUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_video_vae_fp16.safetensors",
+        "extraModels": [
+          {
+            "dir": "vae",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_audio_vae_fp32.safetensors",
+            "filename": "minimax_h3_audio_vae_fp32.safetensors"
+          },
+          {
+            "dir": "loras",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/loras/minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors",
+            "filename": "minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors"
+          }
+        ],
+        "steps": 8,
+        "cfg": 1,
+        "denoise": 1,
+        "template": "sdxl",
+        "promptStyle": "natural",
+        "values": {
+          "quality": ""
+        },
+        "negativePrompt": "",
+        "defaultResolutionTier": 0,
+        "resolutionOptions": [
+          {
+            "label": "720p",
+            "aspects": {
+              "16:9": {
+                "width": 1280,
+                "height": 704
+              },
+              "9:16": {
+                "width": 704,
+                "height": 1280
+              },
+              "1:1": {
+                "width": 960,
+                "height": 960
+              },
+              "4:3": {
+                "width": 1088,
+                "height": 832
+              },
+              "3:4": {
+                "width": 832,
+                "height": 1088
+              },
+              "21:9": {
+                "width": 1472,
+                "height": 640
+              }
+            }
+          }
+        ],
+        "supportsDialogue": true,
+        "dialogueFormat": {
+          "placement": "section",
+          "template": "The character speaks {deliveryWord}: \"{dialogue}\""
+        },
+        "controls": {
+          "steps": {
+            "min": 4,
+            "max": 20,
+            "step": 1
+          }
+        },
+        "requirements": {
+          "minVramGB": 12,
+          "recommendedVramGB": 16,
+          "minRamGB": 32,
+          "sizeGB": 40
+        },
+        "checksums": {
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors": "9255f52b6677845ad238f20dfaafa94727053694127ab7f255c048f0f9365779",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/4cc1d817b6184899b41293954329f576cb5ae86b/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors": "35a88d51044231fe332301d7a62aa81e3f2cba62febeb446e2c1e3e0ef76f2c6",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_video_vae_fp16.safetensors": "7c1f131492e7eddacaac9069a61b81bdd39de5cc96561e677c5eab1cdce5e522",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_audio_vae_fp32.safetensors": "8e505d95dd1561d47abd43d4238fd40d9bb1ae9e147ed0a4cba778d76ae4db48",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/loras/minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors": "693f41129785f31a820d32100b698cdcc42182c27c291f37f47d1ca5f38f5c20"
+        },
+        "acceptsReferenceImages": {
+          "min": 1,
+          "max": 2,
+          "imagePlaceholder": "ref_image_{n}",
+          "slotLabels": [
+            "First Frame",
+            "Last Frame (Optional)"
+          ]
+        },
+        "resolutionOverrides": {
+          "16:9": {
+            "width": 1280,
+            "height": 704
+          },
+          "9:16": {
+            "width": 704,
+            "height": 1280
+          },
+          "1:1": {
+            "width": 960,
+            "height": 960
+          },
+          "4:3": {
+            "width": 1088,
+            "height": 832
+          },
+          "3:4": {
+            "width": 832,
+            "height": 1088
+          },
+          "21:9": {
+            "width": 1472,
+            "height": 640
+          }
+        }
+      }
+    },
+    {
+      "id": "h3-open-i2v-768p",
+      "name": "MiniMax H3 Open (Ref2VA Turbo) · Image / First-Last Frame 768p",
+      "enabled": true,
+      "template": "sdxl",
+      "promptStyle": "natural",
+      "video": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/h3-open-i2v.json",
+        "displayModel": "MiniMax H3 Open (Ref2VA Turbo)",
+        "unet": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+        "unetUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+        "clip": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "clipUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/4cc1d817b6184899b41293954329f576cb5ae86b/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "vae": "minimax_h3_video_vae_fp16.safetensors",
+        "vaeUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_video_vae_fp16.safetensors",
+        "extraModels": [
+          {
+            "dir": "vae",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_audio_vae_fp32.safetensors",
+            "filename": "minimax_h3_audio_vae_fp32.safetensors"
+          },
+          {
+            "dir": "loras",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/loras/minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors",
+            "filename": "minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors"
+          }
+        ],
+        "steps": 8,
+        "cfg": 1,
+        "denoise": 1,
+        "template": "sdxl",
+        "promptStyle": "natural",
+        "values": {
+          "quality": ""
+        },
+        "negativePrompt": "",
+        "defaultResolutionTier": 0,
+        "resolutionOptions": [
+          {
+            "label": "768p",
+            "aspects": {
+              "16:9": {
+                "width": 1344,
+                "height": 768
+              },
+              "9:16": {
+                "width": 768,
+                "height": 1344
+              },
+              "1:1": {
+                "width": 1024,
+                "height": 1024
+              },
+              "4:3": {
+                "width": 1152,
+                "height": 864
+              },
+              "3:4": {
+                "width": 864,
+                "height": 1152
+              },
+              "21:9": {
+                "width": 1536,
+                "height": 640
+              }
+            }
+          }
+        ],
+        "supportsDialogue": true,
+        "dialogueFormat": {
+          "placement": "section",
+          "template": "The character speaks {deliveryWord}: \"{dialogue}\""
+        },
+        "controls": {
+          "steps": {
+            "min": 4,
+            "max": 20,
+            "step": 1
+          }
+        },
+        "requirements": {
+          "minVramGB": 12,
+          "recommendedVramGB": 16,
+          "minRamGB": 32,
+          "sizeGB": 40
+        },
+        "checksums": {
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors": "9255f52b6677845ad238f20dfaafa94727053694127ab7f255c048f0f9365779",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/4cc1d817b6184899b41293954329f576cb5ae86b/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors": "35a88d51044231fe332301d7a62aa81e3f2cba62febeb446e2c1e3e0ef76f2c6",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_video_vae_fp16.safetensors": "7c1f131492e7eddacaac9069a61b81bdd39de5cc96561e677c5eab1cdce5e522",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_audio_vae_fp32.safetensors": "8e505d95dd1561d47abd43d4238fd40d9bb1ae9e147ed0a4cba778d76ae4db48",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/loras/minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors": "693f41129785f31a820d32100b698cdcc42182c27c291f37f47d1ca5f38f5c20"
+        },
+        "acceptsReferenceImages": {
+          "min": 1,
+          "max": 2,
+          "imagePlaceholder": "ref_image_{n}",
+          "slotLabels": [
+            "First Frame",
+            "Last Frame (Optional)"
+          ]
+        },
+        "resolutionOverrides": {
+          "16:9": {
+            "width": 1344,
+            "height": 768
+          },
+          "9:16": {
+            "width": 768,
+            "height": 1344
+          },
+          "1:1": {
+            "width": 1024,
+            "height": 1024
+          },
+          "4:3": {
+            "width": 1152,
+            "height": 864
+          },
+          "3:4": {
+            "width": 864,
+            "height": 1152
+          },
+          "21:9": {
+            "width": 1536,
+            "height": 640
+          }
+        }
+      }
+    },
+    {
+      "id": "h3-open-i2v-768p-silent",
+      "name": "MiniMax H3 Open (Ref2VA Turbo) · Image / First-Last Frame 768p Silent",
+      "enabled": true,
+      "template": "sdxl",
+      "promptStyle": "natural",
+      "video": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/h3-open-i2v-silent.json",
+        "displayModel": "MiniMax H3 Open (Ref2VA Turbo)",
+        "unet": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+        "unetUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+        "clip": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "clipUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/4cc1d817b6184899b41293954329f576cb5ae86b/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "vae": "minimax_h3_video_vae_fp16.safetensors",
+        "vaeUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_video_vae_fp16.safetensors",
+        "extraModels": [
+          {
+            "dir": "vae",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_audio_vae_fp32.safetensors",
+            "filename": "minimax_h3_audio_vae_fp32.safetensors"
+          },
+          {
+            "dir": "loras",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/loras/minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors",
+            "filename": "minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors"
+          }
+        ],
+        "steps": 8,
+        "cfg": 1,
+        "denoise": 1,
+        "template": "sdxl",
+        "promptStyle": "natural",
+        "values": {
+          "quality": ""
+        },
+        "negativePrompt": "",
+        "defaultResolutionTier": 0,
+        "resolutionOptions": [
+          {
+            "label": "768p",
+            "aspects": {
+              "16:9": {
+                "width": 1344,
+                "height": 768
+              },
+              "9:16": {
+                "width": 768,
+                "height": 1344
+              },
+              "1:1": {
+                "width": 1024,
+                "height": 1024
+              },
+              "4:3": {
+                "width": 1152,
+                "height": 864
+              },
+              "3:4": {
+                "width": 864,
+                "height": 1152
+              },
+              "21:9": {
+                "width": 1536,
+                "height": 640
+              }
+            }
+          }
+        ],
+        "supportsDialogue": true,
+        "dialogueFormat": {
+          "placement": "section",
+          "template": "The character speaks {deliveryWord}: \"{dialogue}\""
+        },
+        "controls": {
+          "steps": {
+            "min": 4,
+            "max": 20,
+            "step": 1
+          }
+        },
+        "requirements": {
+          "minVramGB": 12,
+          "recommendedVramGB": 16,
+          "minRamGB": 32,
+          "sizeGB": 40
+        },
+        "checksums": {
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors": "9255f52b6677845ad238f20dfaafa94727053694127ab7f255c048f0f9365779",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/4cc1d817b6184899b41293954329f576cb5ae86b/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors": "35a88d51044231fe332301d7a62aa81e3f2cba62febeb446e2c1e3e0ef76f2c6",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_video_vae_fp16.safetensors": "7c1f131492e7eddacaac9069a61b81bdd39de5cc96561e677c5eab1cdce5e522",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_audio_vae_fp32.safetensors": "8e505d95dd1561d47abd43d4238fd40d9bb1ae9e147ed0a4cba778d76ae4db48",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/loras/minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors": "693f41129785f31a820d32100b698cdcc42182c27c291f37f47d1ca5f38f5c20"
+        },
+        "acceptsReferenceImages": {
+          "min": 1,
+          "max": 2,
+          "imagePlaceholder": "ref_image_{n}",
+          "slotLabels": [
+            "First Frame",
+            "Last Frame (Optional)"
+          ]
+        },
+        "resolutionOverrides": {
+          "16:9": {
+            "width": 1344,
+            "height": 768
+          },
+          "9:16": {
+            "width": 768,
+            "height": 1344
+          },
+          "1:1": {
+            "width": 1024,
+            "height": 1024
+          },
+          "4:3": {
+            "width": 1152,
+            "height": 864
+          },
+          "3:4": {
+            "width": 864,
+            "height": 1152
+          },
+          "21:9": {
+            "width": 1536,
+            "height": 640
+          }
+        }
+      }
+    },
+    {
+      "id": "h3-open-ref2v-silent",
+      "name": "MiniMax H3 Open (Ref2VA Turbo) · Reference to Video 480p Silent",
+      "enabled": true,
+      "template": "sdxl",
+      "promptStyle": "natural",
+      "video": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/h3-open-ref2v-silent.json",
+        "displayModel": "MiniMax H3 Open (Ref2VA Turbo)",
+        "unet": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+        "unetUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+        "clip": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "clipUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/4cc1d817b6184899b41293954329f576cb5ae86b/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "vae": "minimax_h3_video_vae_fp16.safetensors",
+        "vaeUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_video_vae_fp16.safetensors",
+        "extraModels": [
+          {
+            "dir": "vae",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_audio_vae_fp32.safetensors",
+            "filename": "minimax_h3_audio_vae_fp32.safetensors"
+          },
+          {
+            "dir": "loras",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/loras/minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors",
+            "filename": "minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors"
+          }
+        ],
+        "steps": 8,
+        "cfg": 1,
+        "denoise": 1,
+        "template": "sdxl",
+        "promptStyle": "natural",
+        "values": {
+          "quality": ""
+        },
+        "negativePrompt": "",
+        "defaultResolutionTier": 0,
+        "resolutionOptions": [
+          {
+            "label": "480p",
+            "aspects": {
+              "16:9": {
+                "width": 832,
+                "height": 480
+              },
+              "9:16": {
+                "width": 480,
+                "height": 832
+              },
+              "1:1": {
+                "width": 640,
+                "height": 640
+              },
+              "4:3": {
+                "width": 736,
+                "height": 544
+              },
+              "3:4": {
+                "width": 544,
+                "height": 736
+              },
+              "21:9": {
+                "width": 960,
+                "height": 416
+              }
+            }
+          }
+        ],
+        "supportsDialogue": true,
+        "dialogueFormat": {
+          "placement": "section",
+          "template": "The character speaks {deliveryWord}: \"{dialogue}\""
+        },
+        "controls": {
+          "steps": {
+            "min": 4,
+            "max": 20,
+            "step": 1
+          }
+        },
+        "requirements": {
+          "minVramGB": 12,
+          "recommendedVramGB": 16,
+          "minRamGB": 32,
+          "sizeGB": 40
+        },
+        "checksums": {
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors": "9255f52b6677845ad238f20dfaafa94727053694127ab7f255c048f0f9365779",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/4cc1d817b6184899b41293954329f576cb5ae86b/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors": "35a88d51044231fe332301d7a62aa81e3f2cba62febeb446e2c1e3e0ef76f2c6",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_video_vae_fp16.safetensors": "7c1f131492e7eddacaac9069a61b81bdd39de5cc96561e677c5eab1cdce5e522",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_audio_vae_fp32.safetensors": "8e505d95dd1561d47abd43d4238fd40d9bb1ae9e147ed0a4cba778d76ae4db48",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/loras/minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors": "693f41129785f31a820d32100b698cdcc42182c27c291f37f47d1ca5f38f5c20"
+        },
+        "acceptsReferenceImages": {
+          "min": 1,
+          "max": 4,
+          "imagePlaceholder": "ref_image_{n}",
+          "slotLabels": [
+            "Picture 1",
+            "Picture 2",
+            "Picture 3",
+            "Picture 4"
+          ]
+        },
+        "resolutionOverrides": {
+          "16:9": {
+            "width": 832,
+            "height": 480
+          },
+          "9:16": {
+            "width": 480,
+            "height": 832
+          },
+          "1:1": {
+            "width": 640,
+            "height": 640
+          },
+          "4:3": {
+            "width": 736,
+            "height": 544
+          },
+          "3:4": {
+            "width": 544,
+            "height": 736
+          },
+          "21:9": {
+            "width": 960,
+            "height": 416
+          }
+        }
+      }
+    },
+    {
+      "id": "h3-open-ref2v-720p",
+      "name": "MiniMax H3 Open (Ref2VA Turbo) · Reference to Video 720p",
+      "enabled": true,
+      "template": "sdxl",
+      "promptStyle": "natural",
+      "video": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/h3-open-ref2v.json",
+        "displayModel": "MiniMax H3 Open (Ref2VA Turbo)",
+        "unet": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+        "unetUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+        "clip": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "clipUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/4cc1d817b6184899b41293954329f576cb5ae86b/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "vae": "minimax_h3_video_vae_fp16.safetensors",
+        "vaeUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_video_vae_fp16.safetensors",
+        "extraModels": [
+          {
+            "dir": "vae",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_audio_vae_fp32.safetensors",
+            "filename": "minimax_h3_audio_vae_fp32.safetensors"
+          },
+          {
+            "dir": "loras",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/loras/minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors",
+            "filename": "minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors"
+          }
+        ],
+        "steps": 8,
+        "cfg": 1,
+        "denoise": 1,
+        "template": "sdxl",
+        "promptStyle": "natural",
+        "values": {
+          "quality": ""
+        },
+        "negativePrompt": "",
+        "defaultResolutionTier": 0,
+        "resolutionOptions": [
+          {
+            "label": "720p",
+            "aspects": {
+              "16:9": {
+                "width": 1280,
+                "height": 704
+              },
+              "9:16": {
+                "width": 704,
+                "height": 1280
+              },
+              "1:1": {
+                "width": 960,
+                "height": 960
+              },
+              "4:3": {
+                "width": 1088,
+                "height": 832
+              },
+              "3:4": {
+                "width": 832,
+                "height": 1088
+              },
+              "21:9": {
+                "width": 1472,
+                "height": 640
+              }
+            }
+          }
+        ],
+        "supportsDialogue": true,
+        "dialogueFormat": {
+          "placement": "section",
+          "template": "The character speaks {deliveryWord}: \"{dialogue}\""
+        },
+        "controls": {
+          "steps": {
+            "min": 4,
+            "max": 20,
+            "step": 1
+          }
+        },
+        "requirements": {
+          "minVramGB": 12,
+          "recommendedVramGB": 16,
+          "minRamGB": 32,
+          "sizeGB": 40
+        },
+        "checksums": {
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors": "9255f52b6677845ad238f20dfaafa94727053694127ab7f255c048f0f9365779",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/4cc1d817b6184899b41293954329f576cb5ae86b/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors": "35a88d51044231fe332301d7a62aa81e3f2cba62febeb446e2c1e3e0ef76f2c6",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_video_vae_fp16.safetensors": "7c1f131492e7eddacaac9069a61b81bdd39de5cc96561e677c5eab1cdce5e522",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_audio_vae_fp32.safetensors": "8e505d95dd1561d47abd43d4238fd40d9bb1ae9e147ed0a4cba778d76ae4db48",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/loras/minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors": "693f41129785f31a820d32100b698cdcc42182c27c291f37f47d1ca5f38f5c20"
+        },
+        "acceptsReferenceImages": {
+          "min": 1,
+          "max": 4,
+          "imagePlaceholder": "ref_image_{n}",
+          "slotLabels": [
+            "Picture 1",
+            "Picture 2",
+            "Picture 3",
+            "Picture 4"
+          ]
+        },
+        "resolutionOverrides": {
+          "16:9": {
+            "width": 1280,
+            "height": 704
+          },
+          "9:16": {
+            "width": 704,
+            "height": 1280
+          },
+          "1:1": {
+            "width": 960,
+            "height": 960
+          },
+          "4:3": {
+            "width": 1088,
+            "height": 832
+          },
+          "3:4": {
+            "width": 832,
+            "height": 1088
+          },
+          "21:9": {
+            "width": 1472,
+            "height": 640
+          }
+        }
+      }
+    },
+    {
+      "id": "h3-open-ref2v-720p-silent",
+      "name": "MiniMax H3 Open (Ref2VA Turbo) · Reference to Video 720p Silent",
+      "enabled": true,
+      "template": "sdxl",
+      "promptStyle": "natural",
+      "video": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/h3-open-ref2v-silent.json",
+        "displayModel": "MiniMax H3 Open (Ref2VA Turbo)",
+        "unet": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+        "unetUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+        "clip": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "clipUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/4cc1d817b6184899b41293954329f576cb5ae86b/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "vae": "minimax_h3_video_vae_fp16.safetensors",
+        "vaeUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_video_vae_fp16.safetensors",
+        "extraModels": [
+          {
+            "dir": "vae",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_audio_vae_fp32.safetensors",
+            "filename": "minimax_h3_audio_vae_fp32.safetensors"
+          },
+          {
+            "dir": "loras",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/loras/minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors",
+            "filename": "minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors"
+          }
+        ],
+        "steps": 8,
+        "cfg": 1,
+        "denoise": 1,
+        "template": "sdxl",
+        "promptStyle": "natural",
+        "values": {
+          "quality": ""
+        },
+        "negativePrompt": "",
+        "defaultResolutionTier": 0,
+        "resolutionOptions": [
+          {
+            "label": "720p",
+            "aspects": {
+              "16:9": {
+                "width": 1280,
+                "height": 704
+              },
+              "9:16": {
+                "width": 704,
+                "height": 1280
+              },
+              "1:1": {
+                "width": 960,
+                "height": 960
+              },
+              "4:3": {
+                "width": 1088,
+                "height": 832
+              },
+              "3:4": {
+                "width": 832,
+                "height": 1088
+              },
+              "21:9": {
+                "width": 1472,
+                "height": 640
+              }
+            }
+          }
+        ],
+        "supportsDialogue": true,
+        "dialogueFormat": {
+          "placement": "section",
+          "template": "The character speaks {deliveryWord}: \"{dialogue}\""
+        },
+        "controls": {
+          "steps": {
+            "min": 4,
+            "max": 20,
+            "step": 1
+          }
+        },
+        "requirements": {
+          "minVramGB": 12,
+          "recommendedVramGB": 16,
+          "minRamGB": 32,
+          "sizeGB": 40
+        },
+        "checksums": {
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors": "9255f52b6677845ad238f20dfaafa94727053694127ab7f255c048f0f9365779",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/4cc1d817b6184899b41293954329f576cb5ae86b/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors": "35a88d51044231fe332301d7a62aa81e3f2cba62febeb446e2c1e3e0ef76f2c6",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_video_vae_fp16.safetensors": "7c1f131492e7eddacaac9069a61b81bdd39de5cc96561e677c5eab1cdce5e522",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_audio_vae_fp32.safetensors": "8e505d95dd1561d47abd43d4238fd40d9bb1ae9e147ed0a4cba778d76ae4db48",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/loras/minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors": "693f41129785f31a820d32100b698cdcc42182c27c291f37f47d1ca5f38f5c20"
+        },
+        "acceptsReferenceImages": {
+          "min": 1,
+          "max": 4,
+          "imagePlaceholder": "ref_image_{n}",
+          "slotLabels": [
+            "Picture 1",
+            "Picture 2",
+            "Picture 3",
+            "Picture 4"
+          ]
+        },
+        "resolutionOverrides": {
+          "16:9": {
+            "width": 1280,
+            "height": 704
+          },
+          "9:16": {
+            "width": 704,
+            "height": 1280
+          },
+          "1:1": {
+            "width": 960,
+            "height": 960
+          },
+          "4:3": {
+            "width": 1088,
+            "height": 832
+          },
+          "3:4": {
+            "width": 832,
+            "height": 1088
+          },
+          "21:9": {
+            "width": 1472,
+            "height": 640
+          }
+        }
+      }
+    },
+    {
+      "id": "h3-open-ref2v-768p",
+      "name": "MiniMax H3 Open (Ref2VA Turbo) · Reference to Video 768p",
+      "enabled": true,
+      "template": "sdxl",
+      "promptStyle": "natural",
+      "video": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/h3-open-ref2v.json",
+        "displayModel": "MiniMax H3 Open (Ref2VA Turbo)",
+        "unet": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+        "unetUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+        "clip": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "clipUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/4cc1d817b6184899b41293954329f576cb5ae86b/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "vae": "minimax_h3_video_vae_fp16.safetensors",
+        "vaeUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_video_vae_fp16.safetensors",
+        "extraModels": [
+          {
+            "dir": "vae",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_audio_vae_fp32.safetensors",
+            "filename": "minimax_h3_audio_vae_fp32.safetensors"
+          },
+          {
+            "dir": "loras",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/loras/minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors",
+            "filename": "minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors"
+          }
+        ],
+        "steps": 8,
+        "cfg": 1,
+        "denoise": 1,
+        "template": "sdxl",
+        "promptStyle": "natural",
+        "values": {
+          "quality": ""
+        },
+        "negativePrompt": "",
+        "defaultResolutionTier": 0,
+        "resolutionOptions": [
+          {
+            "label": "768p",
+            "aspects": {
+              "16:9": {
+                "width": 1344,
+                "height": 768
+              },
+              "9:16": {
+                "width": 768,
+                "height": 1344
+              },
+              "1:1": {
+                "width": 1024,
+                "height": 1024
+              },
+              "4:3": {
+                "width": 1152,
+                "height": 864
+              },
+              "3:4": {
+                "width": 864,
+                "height": 1152
+              },
+              "21:9": {
+                "width": 1536,
+                "height": 640
+              }
+            }
+          }
+        ],
+        "supportsDialogue": true,
+        "dialogueFormat": {
+          "placement": "section",
+          "template": "The character speaks {deliveryWord}: \"{dialogue}\""
+        },
+        "controls": {
+          "steps": {
+            "min": 4,
+            "max": 20,
+            "step": 1
+          }
+        },
+        "requirements": {
+          "minVramGB": 12,
+          "recommendedVramGB": 16,
+          "minRamGB": 32,
+          "sizeGB": 40
+        },
+        "checksums": {
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors": "9255f52b6677845ad238f20dfaafa94727053694127ab7f255c048f0f9365779",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/4cc1d817b6184899b41293954329f576cb5ae86b/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors": "35a88d51044231fe332301d7a62aa81e3f2cba62febeb446e2c1e3e0ef76f2c6",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_video_vae_fp16.safetensors": "7c1f131492e7eddacaac9069a61b81bdd39de5cc96561e677c5eab1cdce5e522",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_audio_vae_fp32.safetensors": "8e505d95dd1561d47abd43d4238fd40d9bb1ae9e147ed0a4cba778d76ae4db48",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/loras/minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors": "693f41129785f31a820d32100b698cdcc42182c27c291f37f47d1ca5f38f5c20"
+        },
+        "acceptsReferenceImages": {
+          "min": 1,
+          "max": 4,
+          "imagePlaceholder": "ref_image_{n}",
+          "slotLabels": [
+            "Picture 1",
+            "Picture 2",
+            "Picture 3",
+            "Picture 4"
+          ]
+        },
+        "resolutionOverrides": {
+          "16:9": {
+            "width": 1344,
+            "height": 768
+          },
+          "9:16": {
+            "width": 768,
+            "height": 1344
+          },
+          "1:1": {
+            "width": 1024,
+            "height": 1024
+          },
+          "4:3": {
+            "width": 1152,
+            "height": 864
+          },
+          "3:4": {
+            "width": 864,
+            "height": 1152
+          },
+          "21:9": {
+            "width": 1536,
+            "height": 640
+          }
+        }
+      }
+    },
+    {
+      "id": "h3-open-ref2v-768p-silent",
+      "name": "MiniMax H3 Open (Ref2VA Turbo) · Reference to Video 768p Silent",
+      "enabled": true,
+      "template": "sdxl",
+      "promptStyle": "natural",
+      "video": {
+        "provider": "comfyui",
+        "supports": [
+          "local"
+        ],
+        "workflow": "workflows/h3-open-ref2v-silent.json",
+        "displayModel": "MiniMax H3 Open (Ref2VA Turbo)",
+        "unet": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+        "unetUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+        "clip": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "clipUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/4cc1d817b6184899b41293954329f576cb5ae86b/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "vae": "minimax_h3_video_vae_fp16.safetensors",
+        "vaeUrl": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_video_vae_fp16.safetensors",
+        "extraModels": [
+          {
+            "dir": "vae",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_audio_vae_fp32.safetensors",
+            "filename": "minimax_h3_audio_vae_fp32.safetensors"
+          },
+          {
+            "dir": "loras",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/loras/minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors",
+            "filename": "minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors"
+          }
+        ],
+        "steps": 8,
+        "cfg": 1,
+        "denoise": 1,
+        "template": "sdxl",
+        "promptStyle": "natural",
+        "values": {
+          "quality": ""
+        },
+        "negativePrompt": "",
+        "defaultResolutionTier": 0,
+        "resolutionOptions": [
+          {
+            "label": "768p",
+            "aspects": {
+              "16:9": {
+                "width": 1344,
+                "height": 768
+              },
+              "9:16": {
+                "width": 768,
+                "height": 1344
+              },
+              "1:1": {
+                "width": 1024,
+                "height": 1024
+              },
+              "4:3": {
+                "width": 1152,
+                "height": 864
+              },
+              "3:4": {
+                "width": 864,
+                "height": 1152
+              },
+              "21:9": {
+                "width": 1536,
+                "height": 640
+              }
+            }
+          }
+        ],
+        "supportsDialogue": true,
+        "dialogueFormat": {
+          "placement": "section",
+          "template": "The character speaks {deliveryWord}: \"{dialogue}\""
+        },
+        "controls": {
+          "steps": {
+            "min": 4,
+            "max": 20,
+            "step": 1
+          }
+        },
+        "requirements": {
+          "minVramGB": 12,
+          "recommendedVramGB": 16,
+          "minRamGB": 32,
+          "sizeGB": 40
+        },
+        "checksums": {
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors": "9255f52b6677845ad238f20dfaafa94727053694127ab7f255c048f0f9365779",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/4cc1d817b6184899b41293954329f576cb5ae86b/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors": "35a88d51044231fe332301d7a62aa81e3f2cba62febeb446e2c1e3e0ef76f2c6",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_video_vae_fp16.safetensors": "7c1f131492e7eddacaac9069a61b81bdd39de5cc96561e677c5eab1cdce5e522",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/vae/minimax_h3_audio_vae_fp32.safetensors": "8e505d95dd1561d47abd43d4238fd40d9bb1ae9e147ed0a4cba778d76ae4db48",
+          "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/split_files/loras/minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors": "693f41129785f31a820d32100b698cdcc42182c27c291f37f47d1ca5f38f5c20"
+        },
+        "acceptsReferenceImages": {
+          "min": 1,
+          "max": 4,
+          "imagePlaceholder": "ref_image_{n}",
+          "slotLabels": [
+            "Picture 1",
+            "Picture 2",
+            "Picture 3",
+            "Picture 4"
+          ]
+        },
+        "resolutionOverrides": {
+          "16:9": {
+            "width": 1344,
+            "height": 768
+          },
+          "9:16": {
+            "width": 768,
+            "height": 1344
+          },
+          "1:1": {
+            "width": 1024,
+            "height": 1024
+          },
+          "4:3": {
+            "width": 1152,
+            "height": 864
+          },
+          "3:4": {
+            "width": 864,
+            "height": 1152
+          },
+          "21:9": {
+            "width": 1536,
+            "height": 640
+          }
+        }
+      }
+    }
+  ]
+}

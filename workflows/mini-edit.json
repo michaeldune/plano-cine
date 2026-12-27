@@ -1,0 +1,287 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "minimax_h3_image_pruned_int8_convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+      "type": "minimax",
+      "device": "default"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "minimax_h3_image_vae_fp16.safetensors"
+    }
+  },
+  "4": {
+    "class_type": "MiniMaxH3ReferenceToVideo",
+    "inputs": {
+      "clip": [
+        "2",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ],
+      "prompt": "{{prompt}}",
+      "width": "{{width}}",
+      "height": "{{height}}",
+      "length": 5,
+      "ref_image_size": "match",
+      "ref_images.ref_image_1": [
+        "20",
+        0
+      ],
+      "ref_images.ref_image_2": [
+        "sgopt_ref_image_2__src",
+        0
+      ],
+      "ref_images.ref_image_3": [
+        "sgopt_ref_image_3__src",
+        0
+      ],
+      "ref_images.ref_image_4": [
+        "sgopt_ref_image_4__src",
+        0
+      ]
+    }
+  },
+  "5": {
+    "class_type": "ConditioningZeroOut",
+    "inputs": {
+      "conditioning": [
+        "4",
+        0
+      ]
+    }
+  },
+  "6": {
+    "class_type": "EmptyLatentImage",
+    "inputs": {
+      "width": "{{width}}",
+      "height": "{{height}}",
+      "batch_size": 1
+    }
+  },
+  "7": {
+    "class_type": "KSampler",
+    "inputs": {
+      "model": [
+        "lora_7",
+        0
+      ],
+      "positive": [
+        "4",
+        0
+      ],
+      "negative": [
+        "5",
+        0
+      ],
+      "latent_image": [
+        "6",
+        0
+      ],
+      "seed": "{{seed}}",
+      "steps": "{{steps}}",
+      "cfg": "{{cfg}}",
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1
+    }
+  },
+  "8": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "7",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    }
+  },
+  "9": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "33",
+        0
+      ],
+      "filename_prefix": "SumiStudio"
+    }
+  },
+  "20": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "{{ref_image_1}}"
+    }
+  },
+  "28": {
+    "class_type": "ImageScaleBy",
+    "inputs": {
+      "image": [
+        "8",
+        0
+      ],
+      "upscale_method": "lanczos",
+      "scale_by": 0.5
+    }
+  },
+  "29": {
+    "class_type": "ComfySwitchNode",
+    "inputs": {
+      "switch": "{{do_downscale}}",
+      "on_false": [
+        "8",
+        0
+      ],
+      "on_true": [
+        "28",
+        0
+      ]
+    }
+  },
+  "31": {
+    "class_type": "ImageSharpen",
+    "inputs": {
+      "image": [
+        "32",
+        0
+      ],
+      "sharpen_radius": 1,
+      "sigma": 0.7,
+      "alpha": 0.35
+    }
+  },
+  "32": {
+    "class_type": "ImageScaleBy",
+    "inputs": {
+      "image": [
+        "8",
+        0
+      ],
+      "upscale_method": "lanczos",
+      "scale_by": "{{upscale_factor}}"
+    }
+  },
+  "33": {
+    "class_type": "ComfySwitchNode",
+    "inputs": {
+      "switch": "{{do_upscale}}",
+      "on_false": [
+        "29",
+        0
+      ],
+      "on_true": [
+        "31",
+        0
+      ]
+    }
+  },
+  "lora_1": {
+    "class_type": "LoraLoaderModelOnly",
+    "inputs": {
+      "model": [
+        "1",
+        0
+      ],
+      "lora_name": "DBStyle_MMH3_V3.safetensors",
+      "strength_model": "{{lora_1}}"
+    }
+  },
+  "lora_2": {
+    "class_type": "LoraLoaderModelOnly",
+    "inputs": {
+      "model": [
+        "lora_1",
+        0
+      ],
+      "lora_name": "Minimax Image - Flat Style.safetensors",
+      "strength_model": "{{lora_2}}"
+    }
+  },
+  "lora_3": {
+    "class_type": "LoraLoaderModelOnly",
+    "inputs": {
+      "model": [
+        "lora_2",
+        0
+      ],
+      "lora_name": "HyperDetailedPencil_H3.safetensors",
+      "strength_model": "{{lora_3}}"
+    }
+  },
+  "lora_4": {
+    "class_type": "LoraLoaderModelOnly",
+    "inputs": {
+      "model": [
+        "lora_3",
+        0
+      ],
+      "lora_name": "80sFantasyMovieMiniMaxH3Image.safetensors",
+      "strength_model": "{{lora_4}}"
+    }
+  },
+  "lora_5": {
+    "class_type": "LoraLoaderModelOnly",
+    "inputs": {
+      "model": [
+        "lora_4",
+        0
+      ],
+      "lora_name": "60sPsychadelicMiniMaxH3Image.safetensors",
+      "strength_model": "{{lora_5}}"
+    }
+  },
+  "lora_6": {
+    "class_type": "LoraLoaderModelOnly",
+    "inputs": {
+      "model": [
+        "lora_5",
+        0
+      ],
+      "lora_name": "30sTechnicolorMovie_minimaxh3_3339408_epoch_10.safetensors",
+      "strength_model": "{{lora_6}}"
+    }
+  },
+  "lora_7": {
+    "class_type": "LoraLoaderModelOnly",
+    "inputs": {
+      "model": [
+        "lora_6",
+        0
+      ],
+      "lora_name": "bierderMiniMaxH3Image.safetensors",
+      "strength_model": "{{lora_7}}"
+    }
+  },
+  "sgopt_ref_image_2__src": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "{{ref_image_2}}"
+    }
+  },
+  "sgopt_ref_image_3__src": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "{{ref_image_3}}"
+    }
+  },
+  "sgopt_ref_image_4__src": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "{{ref_image_4}}"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Plano Cine</title><link rel="stylesheet" href="style.css">
+<header class="mast"><div class="mastInner"><div class="brand"><svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="#76bfff" stroke-width="2.6"><circle cx="16" cy="16" r="13"/><path d="M14 3l9 16M26 7L16 24M29 18H10M18 29L9 13M6 25L16 8M3 14h19"/></svg>Plano <span>Cine</span></div><button id="projects">▱　My Projects　⌄</button><span id="host"></span><button id="toolsHelp" aria-label="Help">?</button></div></header>
+<dialog id="helpSheet"><h2>Plano Cine</h2><p>Click an Explore card to load a shot. If your shot already has content, the scene opens as a new shot.</p><p>Choose Image or Video, set the camera and lighting, and select a model. Generation requires SimpliGen. Save completed takes to the gallery before leaving.</p><button id="dismiss">Close</button></dialog>
+<main><div id="hero"><div id="posters" role="img" aria-label="Featured scene"></div><h1>YOU CALL THE <span>SHOTS</span></h1><p>Direct your next scene with local image and video models.</p>
+</div>
+<div id="viewer" hidden><div id="screen"><div id="frame"><div id="picture"></div><div id="grid"></div><small id="slate"></small></div></div><div class="row"><button id="lines">Grid</button><button id="home">Inspiration</button><div id="takes"></div></div></div>
+<div class="dock">
+<div class="tabs"><button id="photo">Image</button><button id="film">Video</button></div>
+<div class="console">
+<div id="cards"></div>
+<div class="composer">
+<div class="entry"><textarea id="scene" rows="2" placeholder="Describe your scene… Use @ to add a character."></textarea><div id="quick" role="group" aria-label="Prompt tools"></div></div><div id="speechBar" hidden><input id="speech" maxlength="400" aria-label="Spoken dialogue"><button id="audioOn">Enable audio</button><button id="clearSpeech" title="Clear dialogue">×</button></div>
+<div class="tools"><button id="plus" title="Add image">＋</button><button id="model"></button><div id="format"></div><select id="quality" title="Image resolution"><option value="2k">◇ 2K</option><option value="native">Native</option></select><select id="res" title="Video resolution"><option>480p</option><option>720p</option><option>768p</option></select><div id="time"></div><button id="motionBtn" title="Motion and sound">Sound</button><select id="copies" title="Variations per shot"><option value="1">×1</option><option value="2">×2</option><option value="3">×3</option><option value="4">×4</option></select><button id="sequence">Shots</button></div>
+<button id="character"><em>＋</em><span>CHARACTER</span></button><button id="cameraTile"><i class="cam"></i>Camera<small id="lensName"></small></button><button id="run">✦　Generate<small id="kind"></small></button>
+</div></div></div>
+<div class="row bottom"><span id="status" role="status"></span><button id="cancel" hidden>Stop</button><button id="view" hidden>View take</button></div>
+<div id="panel" hidden><div class="row"><b id="heading"></b><button id="close">Close ×</button></div>
+<div id="reference"><p id="limit"></p><div id="refs"></div><div class="row"><button id="pick">＋ Image or gallery</button><button id="actor">＋ Character</button></div></div>
+<div id="libraryBody"></div><div id="controls"></div>
+<div id="plan"><nav id="shots"></nav><div class="row"><button id="prev">←</button><button id="next">→</button><span id="count"></span><button id="add">＋ Shot</button><button id="dup">Duplicate</button><button id="del">Remove</button></div>
+<div class="row"><button id="split">Create shots from lines</button><button id="save">Save script</button><button id="thirty">Plan 30 s · 3 shots</button><button id="batch">Generate sequence</button></div></div>
+<section id="visuals" hidden></section><div id="wheel"></div><p id="hint"></p><div id="install"></div><details><summary>Model prompt</summary><p id="prompt"></p><button id="copy">Copy prompt</button></details>
+</div>
+<section id="collection"><div class="library"><button id="explore">◉　Explore</button><button id="history">▧　Creations</button><button id="cast">▤　Library</button><button id="stars">♡　Favorites</button><input type="search" id="searchFilms" placeholder="Search scenes or genres" aria-label="Search scenes or genres"></div><div id="shelf"></div></section></main><dialog id="quickSheet"></dialog><script src="profiles.js"></script><script src="main.js"></script></html>
+
